@@ -1,0 +1,240 @@
+
+#### Additonal filters
+
+The module comes with a few additional helper filters. If you don't need them you can disable in the module's settings page.
+
+
+**activeclass**
+
+Adds an 'active' class if the Page passed is the current page, or it is a children of the parent page (multi-level). Useful for navigation items or sliders for example. You can change the default className to another one by passing it as a parameter (added using  ":'current'" in the following snippet). Note that you need to take care of the spaces if you use another classes on the element.
+
+```php
+<ul n:inner-foreach="$menuItems as $p">
+    <li class="menu-item {$p|activeclass:'current'}">
+        <a href="{$p->url)}">{$p->title|noescape}</a>
+    </li>
+</ul>
+```
+
+
+**bd, bdl, d**
+
+Fires bd(), bdl() or d() functions of Tracy Debugger module.
+
+```php
+{$page->title|bd}
+{$page->title|bdl}
+{$page->title|d}
+```
+
+
+**bgimage**
+
+Adds an inline style with background-image: url(...).
+
+```php
+<div {$page->featured_image->size(1180,320)|bgimage|noescape}></div>
+// result:
+// <div style="background-image: url('/site/assets/files/1/image.1180x320.jpg')"></div>
+```
+
+
+**bodyclass**
+
+Adds some classes to the element (preferably to the "body") reflecting the page ID, template and user language (if applicable):
+
+- page ID: eg. "page-1032"
+- template name: "template-basic-page" (or "home" in case of the homepage)
+- language: "lang-default"
+
+```php
+<body class="{$page|bodyclass}">
+```
+
+
+**breadcrumb**
+
+Generates markup (unordered HTML list) for breadcrumbs. Note that no separator is added, use CSS for that.
+
+Pass an array of options to fine-tune:
+
+- **root**: root page to start the breadcrumb from (selector or Page). Default: Home page 
+- **addHome**: whether to prepend the Home page. Default: true
+- **addCurrent**: append the current page. Default: false
+- **addCurrentLink**: whether to add link when appending the current page. Default: false
+- **class**: CSS class to add to the "ul" tag. Default: "breadcrumb". Pass an empty string to remove class.
+- **id**: CSS id to add to the "ul" tag. Default: none (no id added)
+- **addAttributes**: add "data-page" attributes to 'LI' tags with the corresponding page id. Default: false
+
+
+```php
+<div>
+    {$page|breadcrumb|noescape}
+    {$page|breadcrumb:array('addCurrent' => true, 'addHome' => false, 'addCurrentLink' => true)|noescape}
+    {$page|breadcrumb:array('root' => 1038, 'addCurrent' => true, 'id' => 'breadcrumb-top', 'class' => 'breadcrumb custom-class')|noescape}
+</div>
+```
+
+
+**consolelog**
+
+Logs to the console (developer tools).
+
+```php
+{$page->title|consolelog}
+```
+
+
+**count**
+
+Returns the number of items in PageArray. Can be used for checking if there's any items to show (eg. with n:if).
+
+```php
+{var $services = 'template=services, parent.template=home'}
+<div n:if="($services|count)">
+    {* do something if there are items in $services PageArray *}
+</div>
+```
+
+
+**default**
+
+Returns the specified default value if empty or falsy value is passed. You can use it for example to substitute simple if-else conditions.
+
+```php
+<div>
+    {$page->product_description|default:'No description is available for this product.'}
+</div>
+```
+
+
+**get**
+
+Provides an easy way to get a field value of a page. Defaults to the "title" field. Using this filter eliminates the need of the extra parenthesis.
+
+```php
+<p>
+    {1|get:httpUrl}
+</p>
+```
+
+
+**getpage**
+
+This is a "filter" version of the macro "page" (see above) that makes really easy to reference a page by ID or selector.
+
+Note: use parenthesis to access the returned Page object's methods.
+
+```php
+<p>
+    {(1|getpage)->title}
+</p>
+```
+
+```php
+<p>
+    {(1|getpage)->getLanguageValue('de', 'title')}
+</p>
+```
+
+
+**getpages**
+
+This is a "filter" version of the macro "pages" (see above). The difference is that you can pass an extra selector too.
+
+```php
+<p n:foreach="('parent=1088'|getpages) as $p">
+    {$p->title|noescape}
+</p>
+
+{* $view->servicesPages is set in ready.php and contains "template=service,sort=-created" *}
+{* now get only 6 of them *}
+<p n:foreach="($servicePages|getpages:'limit=6') as $p">
+    {$p->title|noescape}
+</p>
+```
+
+
+**getparent**
+
+Simply returns the given PageArray's parent page, eg. when using with getpages filter.
+
+```php
+<p>
+    {('template=portfolio-items'|getpages|getparent)->title}
+</p>
+```
+
+**niceurl**
+
+Removes "http(s)" and/or "www" from a link, useful for outputting shorter links.
+
+```php
+{* remove www and http *}
+<a href="{$page->httpUrl}">{$page->httpUrl|niceurl}</a>
+{* remove "http" only *}
+<a href="{$page->httpUrl}">{$page->httpUrl|niceurl:'http'}</a>
+{* remove "www" only *}
+<a href="{$page->httpUrl}">{$page->httpUrl|niceurl:'www'}</a>
+{* remove trailing "/" *}
+<a href="{$page->httpUrl}">{$page->httpUrl|niceurl:'/'}</a>
+{* remove "www" and trailing "/" *}
+<a href="{$page->httpUrl}">{$page->httpUrl|niceurl:'www/'}</a>
+```
+
+
+**onlynumbers**
+
+Removes everything other than numbers. You could also use the built-in "replaceRE" filter.
+
+```php
+<p>
+    {$page->phone|onlynumbers}
+</p>
+```
+
+**renderpager**
+
+Returns a pagination markup (pager) when applied to a PageArray. Accepts one parameter: a number (numPageLinks) or an array to override the defaults. The alias "pager" can also be used.
+
+```php
+{$pArr|renderpager|noescape}
+{$pArr|renderpager:2|noescape}
+{$pArr|renderpager:array('nextItemLabel' => 'next')|noescape}
+{$pArr|renderpager:$customPaginationSettings|noescape}
+```
+
+In the examples above $customPaginationSettings is an array that you can set eg. in ready.php:
+
+```php
+$view->customPaginationSettings = array(
+    'numPageLinks'       => 3, // Default: 10
+    'getVars'            => null, // Default: empty array
+    'baseUrl'            => array(), // Default: empty
+    'listMarkup'         => "<ul class='pagination'>{out}</ul>",
+    'itemMarkup'         => "<li class='{class}'>{out}</li>",
+    'linkMarkup'         => "<a href='{url}'><span>{out}</span></a>",
+    'nextItemLabel'      => 'next page',
+    'previousItemLabel'  => 'previous page',
+    'separatorItemLabel' => '',
+    'separatorItemClass' => '',
+    'nextItemClass'      => 'next',
+    'previousItemClass'  => 'previous',
+    'lastItemClass'      => 'last',
+    'currentItemClass'   => 'active'
+);
+```
+
+
+**sanitize**
+
+Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
+
+Examples:
+
+```php
+{('Lorem ipsum')|sanitize:'fieldName'}
+{$p->body|sanitize:'text', ['multiLine' => false]}
+{$p->body|sanitize:'text', array('multiLine' => true, 'stripTags' => false)}
+{('2017/02/28')|sanitizer:'date', 'YYY F j.', array('returnFormat' => 'Y. F j.')}
+```
