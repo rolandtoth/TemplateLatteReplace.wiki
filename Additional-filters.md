@@ -1,4 +1,3 @@
-
 The module comes with a few additional helper filters. If you don't need them you can disable in the module's settings page.
 
 
@@ -245,11 +244,19 @@ $view->customPaginationSettings = array(
 
 Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
-Examples:
-
 ```php
 {('Lorem ipsum')|sanitize:'fieldName'}
 {$p->body|sanitize:'text', ['multiLine' => false]}
 {$p->body|sanitize:'text', array('multiLine' => true, 'stripTags' => false)}
 {('2017/02/28')|sanitizer:'date', 'YYY F j.', array('returnFormat' => 'Y. F j.')}
+```
+
+
+## surround
+
+Surround item or array of items with html tag.
+
+```php
+{$page->title|surround:'h2'|noescape}
+{$page->children->title()|surround:'li'|surround:'ul class="list" data-tooltip="Children of {$page->title}"'|noescape}
 ```
