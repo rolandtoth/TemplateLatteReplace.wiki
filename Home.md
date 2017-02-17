@@ -373,15 +373,7 @@ You can also add your custom macros by using "$view->addMacro()". See the file "
 
 There are a few additional (convenience) filters and macros to use in view files.
 
-
-#### Additional macros
-
-[See here](https://github.com/rolandtoth/TemplateLatteReplace/wiki/Additional-macros).
-
-
-#### Additonal filters
-
-[See here](https://github.com/rolandtoth/TemplateLatteReplace/wiki/Additional-filters).
+See additional macros and filters [here](https://github.com/rolandtoth/TemplateLatteReplace/wiki/Additional-macros) and [here](https://github.com/rolandtoth/TemplateLatteReplace/wiki/Additional-filters).
 
 
 ### String translation
@@ -492,11 +484,7 @@ You can also use "_p" (single underscore) as an alias for "__p".
 
 PhpStorm has Nette and Latte plugins, but unfortunately the Latte plugin breaks the HTML autocomplete feature in Latte files. This can be solved by setting the “.latte” extension to be perceived as a Smarty file (see “File Types” in the Settings).
 
-![PhpStorm Latte file type](./images/phpstorm-latte-file-type.png)
-
 Additionally, add Latte tag attributes to HTML Inspections to make them available in autocomplete.
-
-![PhpStorm Latte attributes](./images/phpstorm-latte-attributes.png)
 
 I have the following attributes added though the list is probably not complete:
 
