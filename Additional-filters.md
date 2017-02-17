@@ -163,6 +163,22 @@ Simply returns the given PageArray's parent page, eg. when using with getpages f
 </p>
 ```
 
+
+## lazy
+
+Adds `data-src` tag to img tag to be used with [LazySizes](https://github.com/aFarkas/lazysizes). 
+
+Requires lazysizes.js added manually and adding the "lazyload" class to the image. 
+
+Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
+
+```php
+<img src="{$page->images->first()->width(900)|lazy:3|noescape}" alt="" class="lazyload" />
+// output:
+// <img src="/site/assets/files/1/image.300x0.jpg" data-src="/site/assets/files/1/mobile.900x0.jpg" class="lazyload" alt="">
+```
+
+
 ## niceurl
 
 Removes "http(s)" and/or "www" from a link, useful for outputting shorter links.
