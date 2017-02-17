@@ -2,7 +2,7 @@
 The module comes with a few additional helper filters. If you don't need them you can disable in the module's settings page.
 
 
-**activeclass**
+## activeclass
 
 Adds an 'active' class if the Page passed is the current page, or it is a children of the parent page (multi-level). Useful for navigation items or sliders for example. You can change the default className to another one by passing it as a parameter (added using  ":'current'" in the following snippet). Note that you need to take care of the spaces if you use another classes on the element.
 
@@ -15,7 +15,7 @@ Adds an 'active' class if the Page passed is the current page, or it is a childr
 ```
 
 
-**bd, bdl, d**
+## bd, bdl, d
 
 Fires bd(), bdl() or d() functions of Tracy Debugger module.
 
@@ -26,7 +26,7 @@ Fires bd(), bdl() or d() functions of Tracy Debugger module.
 ```
 
 
-**bgimage**
+## bgimage
 
 Adds an inline style with background-image: url(...).
 
@@ -37,7 +37,7 @@ Adds an inline style with background-image: url(...).
 ```
 
 
-**bodyclass**
+## bodyclass
 
 Adds some classes to the element (preferably to the "body") reflecting the page ID, template and user language (if applicable):
 
@@ -50,7 +50,7 @@ Adds some classes to the element (preferably to the "body") reflecting the page 
 ```
 
 
-**breadcrumb**
+## breadcrumb
 
 Generates markup (unordered HTML list) for breadcrumbs. Note that no separator is added, use CSS for that.
 
@@ -74,7 +74,7 @@ Pass an array of options to fine-tune:
 ```
 
 
-**consolelog**
+## consolelog
 
 Logs to the console (developer tools).
 
@@ -83,7 +83,7 @@ Logs to the console (developer tools).
 ```
 
 
-**count**
+## count
 
 Returns the number of items in PageArray. Can be used for checking if there's any items to show (eg. with n:if).
 
@@ -95,7 +95,7 @@ Returns the number of items in PageArray. Can be used for checking if there's an
 ```
 
 
-**default**
+## default
 
 Returns the specified default value if empty or falsy value is passed. You can use it for example to substitute simple if-else conditions.
 
@@ -106,7 +106,7 @@ Returns the specified default value if empty or falsy value is passed. You can u
 ```
 
 
-**get**
+## get
 
 Provides an easy way to get a field value of a page. Defaults to the "title" field. Using this filter eliminates the need of the extra parenthesis.
 
@@ -117,7 +117,7 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 ```
 
 
-**getpage**
+## getpage
 
 This is a "filter" version of the macro "page" (see above) that makes really easy to reference a page by ID or selector.
 
@@ -136,7 +136,7 @@ Note: use parenthesis to access the returned Page object's methods.
 ```
 
 
-**getpages**
+## getpages
 
 This is a "filter" version of the macro "pages" (see above). The difference is that you can pass an extra selector too.
 
@@ -153,7 +153,7 @@ This is a "filter" version of the macro "pages" (see above). The difference is t
 ```
 
 
-**getparent**
+## getparent
 
 Simply returns the given PageArray's parent page, eg. when using with getpages filter.
 
@@ -163,7 +163,7 @@ Simply returns the given PageArray's parent page, eg. when using with getpages f
 </p>
 ```
 
-**niceurl**
+## niceurl
 
 Removes "http(s)" and/or "www" from a link, useful for outputting shorter links.
 
@@ -181,7 +181,7 @@ Removes "http(s)" and/or "www" from a link, useful for outputting shorter links.
 ```
 
 
-**onlynumbers**
+## onlynumbers
 
 Removes everything other than numbers. You could also use the built-in "replaceRE" filter.
 
@@ -191,7 +191,8 @@ Removes everything other than numbers. You could also use the built-in "replaceR
 </p>
 ```
 
-**renderpager**
+
+## renderpager
 
 Returns a pagination markup (pager) when applied to a PageArray. Accepts one parameter: a number (numPageLinks) or an array to override the defaults. The alias "pager" can also be used.
 
@@ -224,7 +225,7 @@ $view->customPaginationSettings = array(
 ```
 
 
-**sanitize**
+## sanitize
 
 Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
