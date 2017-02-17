@@ -4,13 +4,6 @@ Template Latte Replace
 [Nette Latte](https://latte.nette.org/) template engine support for [ProcessWire CMS](http://processwire.com/).
 
 
-## Links
-
-- [Modules Directory](http://modules.processwire.com/modules/template-latte-replace/)
-
-- [ProcessWire forum topic](https://processwire.com/talk/topic/13168-module-template-latte-replace/)
-
-
 ## Install
 
 1. Install the module
