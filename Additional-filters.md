@@ -36,6 +36,21 @@ Adds an inline style with background-image: url(...).
 ```
 
 
+## bgset
+
+Adds `data-bgset` tag to elements to be used with [LazySizes bgset plugin](https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/bgset). 
+
+Requires lazysizes.js and ls.bgset.js added manually and adding the "lazyload" class to the element.
+
+Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
+
+```php
+<div src="{$page->images->first()->width(900)|bgset:3|noescape}" class="lazyload"></div>
+// output:
+// <div style="background-image: url('/site/assets/files/1/image.200x75.jpg')" data-bgset="/site/assets/files/1/image.600x225.jpg" class="lazyload"></div>
+```
+
+
 ## bodyclass
 
 Adds some classes to the element (preferably to the "body") reflecting the page ID, template and user language (if applicable):
