@@ -1,6 +1,4 @@
 
-#### Additional macros
-
 The module comes with a few helper macros. If you don't need them you can disable in the module's settings page.
 
 **iff**
