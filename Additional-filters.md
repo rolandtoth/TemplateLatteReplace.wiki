@@ -225,7 +225,6 @@ Removes everything other than numbers. You could also use the built-in "replaceR
 ## protectemail
 
 Protects email with different methods (javascript/js, javascript_charcode, hex, drupal, texy). 
-
 Defaults to `javascript` mode.
 
 ```php
@@ -233,7 +232,7 @@ Defaults to `javascript` mode.
 
 {$email|protectemail|noescape}
 {$email|protectemail:'javascript'|noescape}
-{$email|v:'hex','Email me','class="mailto-link"'|noescape}
+{$email|protectemail:'hex','Email me','class="mailto-link"'|noescape}
 {$email . '?subject=The%20subject%20of%20the%20mail'|protectemail:'js','Email me','class="button"'|noescape}
 ```
 
