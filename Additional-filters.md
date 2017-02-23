@@ -224,7 +224,9 @@ Removes everything other than numbers. You could also use the built-in "replaceR
 
 ## protectemail
 
-Protects email with different methods (javascript/js, javascript_charcode, hex, drupal, texy). Defaults to `javascript` mode.
+Protects email with different methods (javascript/js, javascript_charcode, hex, drupal, texy). 
+
+Defaults to `javascript` mode.
 
 ```php
 {var $email = 'info@domain.com'}
