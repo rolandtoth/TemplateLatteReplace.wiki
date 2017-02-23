@@ -222,6 +222,20 @@ Removes everything other than numbers. You could also use the built-in "replaceR
 ```
 
 
+## protectemail
+
+Protects email with different methods (javascript/js, javascript_charcode, hex, drupal, texy). Defaults to `javascript` mode.
+
+```php
+{var $email = 'info@domain.com'}
+
+{$email|protectemail|noescape}
+{$email|protectemail:'javascript'|noescape}
+{$email|v:'hex','Email me','class="mailto-link"'|noescape}
+{$email . '?subject=The%20subject%20of%20the%20mail'|protectemail:'js','Email me','class="button"'|noescape}
+```
+
+
 ## renderpager
 
 Returns a pagination markup (pager) when applied to a PageArray. Accepts one parameter: a number (numPageLinks) or an array to override the defaults. The alias "pager" can also be used.
