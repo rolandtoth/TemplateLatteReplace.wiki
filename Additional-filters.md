@@ -133,6 +133,7 @@ Requires a few lines of additional CSS, see below.
 
 - **width**: iframe width in pixels (get from embed code, default: 560)
 - **height**: iframe height in pixels (get from embed code, default: 315)
+- **upscale**: if set to false, the iframe won't be bigger than the original width
 - **attr**: attributes to add to the `iframe` tag
 - **wrapAttr**: attributes to add to the wrapper tag. Note: overrides the default `class="embed-wrap"` attribute
 - **srcAttr**: use this to change the default `src` tag to something else, eg. `data-src` for lazy loading purposes
