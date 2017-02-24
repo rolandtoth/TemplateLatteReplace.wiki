@@ -124,8 +124,8 @@ Returns the specified default value if empty or falsy value is passed. You can u
 
 Generates markup for responsive iframe embed. 
 
-Apply the filter to the embed url (not the video url or the whole embed code).
-Determines aspect ratio from width/height parameters and adds as it as an inline style.
+Apply the filter to the embed url (not the video url nor the whole embed code).
+Determines aspect ratio from width/height parameters and adds it as an inline style.
 Requires a few lines of additional CSS, see below.
 
 ### Parameters (array):
