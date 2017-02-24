@@ -1,4 +1,6 @@
-The module comes with a few additional helper filters. If you don't need them you can disable in the module's settings page.
+The module comes with a few additional helper filters. Some of them are ProcessWire-specific or included only for demonstration purposes.
+
+If you don't need them you can disable in the module's settings page.
 
 
 ## activeclass
