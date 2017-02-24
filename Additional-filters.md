@@ -53,11 +53,12 @@ Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
 
 ## bodyclass
 
-Adds some classes to the element (preferably to the "body") reflecting the page ID, template and user language (if applicable):
+Adds some classes to the element (preferably to the "body") reflecting the page ID, template and user language, page number (if applicable):
 
 - page ID: eg. "page-1032"
 - template name: "template-basic-page" (or "home" in case of the homepage)
 - language: "lang-default"
+- pagination: "pagenum-2"
 
 ```php
 <body class="{$page|bodyclass}">
