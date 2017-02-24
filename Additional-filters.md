@@ -120,6 +120,59 @@ Returns the specified default value if empty or falsy value is passed. You can u
 ```
 
 
+## embediframe
+
+Generates markup for responsive iframe embed. 
+
+Apply the filter to the embed url (not the video url or the whole embed code).
+Determines aspect ratio from width/height parameters and adds as it as an inline style.
+Requires a few lines of additional CSS, see below.
+
+### Parameters (array):
+
+- **width**: iframe width in pixels (get from embed code, default: 560)
+- **height**: iframe height in pixels (get from embed code, default: 315)
+- **attr**: attributes to add to the `iframe` tag
+- **wrapAttr**: attributes to add to the wrapper tag. Note: overrides the default `class="embed-wrap"` attribute
+- **srcAttr**: use this to change the default `src` tag to something else, eg. `data-src` for lazy loading purposes
+
+
+```php
+{var $url = 'https://www.youtube.com/embed/IHqnLQy9R1A'}
+
+{$url|embediframe|noescape}
+{$url|embediframe: array('attr' => 'class="lazyload" allowfullscreen')|noescape}
+{$url|embediframe: array('attr' => 'class="lazyload" allowfullscreen', 'wrapAttr' => 'class="embed-wrap video"', 'srcAttr' => 'data-src')|noescape}
+```
+
+### CSS:
+
+```CSS
+.embed-wrap {
+  margin: 0 auto; /* optional */
+}
+.embed-wrap > div {
+  position: relative;
+  height: 0;
+}
+.embed-wrap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+```
+
+### Generated markup without parameters:
+
+```html
+<div class="embed-wrap"><div style="padding-bottom:56.25%"><iframe width="560" height="315" src="https://www.youtube.com/embed/IHqnLQy9R1A"></iframe></div></div>
+```
+
+Adjust the wrapper element width to set the iframe width.
+
 ## get
 
 Provides an easy way to get a field value of a page. Defaults to the "title" field. Using this filter eliminates the need of the extra parenthesis.
