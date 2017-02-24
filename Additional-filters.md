@@ -183,7 +183,7 @@ Requires a few lines of additional CSS, see below.
 ### Tips
 
 - adjust the wrapper element width to set the iframe width (in CSS)
-- to lazyload iframes width [LazySizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src`.
+- to lazyload iframes width [LazySizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src` (plus include lazysizes.js too)
 
 
 ## get
