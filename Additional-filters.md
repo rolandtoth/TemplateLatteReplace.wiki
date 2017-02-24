@@ -165,13 +165,25 @@ Requires a few lines of additional CSS, see below.
 }
 ```
 
-### Generated markup without parameters:
+### Generated markup
+
+**Default (no parameters)**:
 
 ```html
 <div class="embed-wrap"><div style="padding-bottom:56.25%"><iframe width="560" height="315" src="https://www.youtube.com/embed/IHqnLQy9R1A"></iframe></div></div>
 ```
 
-Adjust the wrapper element width to set the iframe width.
+**With various parameters**:
+
+```html
+<div class="embed-wrap video"><div style="padding-bottom:56.25%"><iframe width="560" height="315" data-src="https://www.youtube.com/embed/IHqnLQy9R1A" class="lazyload" allowfullscreen></iframe></div></div>
+```
+
+### Tips
+
+- adjust the wrapper element width to set the iframe width (in CSS)
+- to lazyload iframes width [LazySizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src`.
+
 
 ## get
 
