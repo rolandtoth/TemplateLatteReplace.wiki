@@ -367,9 +367,9 @@ Truncates html string. Unlike the built-in [truncate](https://latte.nette.org/en
 
 Parameters:
 
-- limit (default: 120). Truncating can be disabled using `false`.
-- break (default: ' '). Truncate before the first occurrence of the break character (after the number of characters set in limit)
-- pad (default: '…' - ellipsis). Character(s) to add at the end of truncated text (adds it inside html tags).
+- **limit**: truncate text on this character count. Default: 120. Truncating can be disabled using `false`).
+- **break**: truncate before the first occurrence of the break character (after the number of characters set in limit). Default: ' '.
+- **pad**: character(s) to add at the end of truncated text (inside html tags). Default: '…' (ellipsis).
 
 Use `null` to use the default values.
 
@@ -377,12 +377,12 @@ Use `null` to use the default values.
 {*truncate html at 100 chars*}
 {$page->body|truncatehtml:100|noescape}
 
-{*disable truncating, eg. for testing*}
-{$page->body|truncatehtml:false|noescape}
-
 {*truncate html at 100 chars, break on ' ' (null = default) and add ' [...]' pad*}
 {$page->body|truncatehtml:100,null,' [...]'|noescape}
 
 {*truncate html at 120 chars (null = default), and truncate before the first paragraph that occurs after 120 chars*}
 {$page->body|truncatehtml:null,'<p>',''|noescape}
+
+{*disable truncating, eg. for testing*}
+{$page->body|truncatehtml:false|noescape}
 ```
