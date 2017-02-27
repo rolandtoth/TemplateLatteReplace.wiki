@@ -42,7 +42,7 @@ Adds an inline style with background-image: url(...).
 
 Adds `data-bgset` tag to elements to be used with [LazySizes bgset plugin](https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/bgset). 
 
-Requires lazysizes.js and ls.bgset.js added manually and adding the "lazyload" class to the element.
+Requires lazysizes.js and ls.bgset.js added manually and adding the "lazyload" class to the element. For IE11 [respimage polyfill](https://github.com/aFarkas/respimage) is also needed.
 
 Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
 
@@ -251,7 +251,7 @@ Simply returns the given PageArray's parent page, eg. when using with getpages f
 
 Adds `data-src` tag to img tag to be used with [LazySizes](https://github.com/aFarkas/lazysizes). 
 
-Requires lazysizes.js added manually and adding the "lazyload" class to the image. 
+Requires lazysizes.js added manually and adding the "lazyload" class to the image. For IE11 [respimage polyfill](https://github.com/aFarkas/respimage) is also needed.
 
 Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
 
