@@ -359,3 +359,30 @@ Surround item or array of items with html tag.
 {$page->title|surround:'h2'|noescape}
 {$page->children->title()|surround:'li'|surround:'ul class="list" data-tooltip="Children of {$page->title}"'|noescape}
 ```
+
+
+## truncatehtml
+
+Truncates html string. Closes opened html tags to the end.
+
+Parameters:
+
+- limit (default: 120). Truncating can be disabled using `false`.
+- break (default: ' '). Truncate before the first occurrence of the break character (after the number of characters set in limit)
+- pad (default: '…' - ellipsis). Character(s) to add at the end of truncated text (adds it inside html tags).
+
+Use `null` to use the default values.
+
+```php
+{*truncate html at 100 chars*}
+{$page->body|truncatehtml:100|noescape}
+
+{*disable truncating, eg. for testing*}
+{$page->body|truncatehtml:false|noescape}
+
+{*truncate html at 100 chars, break on ' ' (null = default) and add ' [...]' pad*}
+{$page->body|truncatehtml:100,null,' [...]'|noescape}
+
+{*truncate html at 120 chars (null = default), and truncate before the first paragraph that occurs after 120 chars*}
+{$page->body|truncatehtml:null,'<p>',''|noescape}
+```
