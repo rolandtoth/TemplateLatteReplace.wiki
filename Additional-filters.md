@@ -381,7 +381,7 @@ Use `null` to use the default values.
 {$page->body|truncatehtml:100,null,' [...]'|noescape}
 
 {*truncate html at 120 chars (null = default), and truncate before the first paragraph that occurs after 120 chars*}
-{$page->body|truncatehtml:null,'<p>',''|noescape}
+{$page->body|truncatehtml:null,'<p',''|noescape}
 
 {*disable truncating, eg. for testing*}
 {$page->body|truncatehtml:false|noescape}
