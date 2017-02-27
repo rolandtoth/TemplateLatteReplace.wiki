@@ -363,7 +363,7 @@ Surround item or array of items with html tag.
 
 ## truncatehtml
 
-Truncates html string. Closes opened html tags to the end.
+Truncates html string. Adds closing html tags to the end.
 
 Parameters:
 
