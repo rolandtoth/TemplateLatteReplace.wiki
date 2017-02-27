@@ -363,7 +363,7 @@ Surround item or array of items with html tag.
 
 ## truncatehtml
 
-Truncates html string. Adds closing html tags to the end.
+Truncates html string. Unlike the built-in [truncate](https://latte.nette.org/en/filters#toc-truncate) filter it adds closing html tags to the end.
 
 Parameters:
 
