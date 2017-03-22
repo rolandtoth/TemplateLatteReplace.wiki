@@ -2,6 +2,37 @@
 The module comes with a few helper macros. If you don't need them you can disable in the module's settings page.
 
 
+## editlink
+
+Renders a link to open the admin and edit the page in question.
+
+**Parameters**:
+
+- target: the Page to edit in the admin
+- text: text that appears on the link (default: `Edit`)
+- class: CSS class (default: `edit-link`)
+- target: same as the HTML target attribute (defaul: `_blank`)
+
+```php
+{* all parameters: target Page, text to show, CSS class *}
+{editlink target => $p, text => 'Edit page', class => 'edit-link', target => '_blank'}
+
+{* Edit link for $p (ProcessWire page) *}
+{editlink target => $p}
+{editlink $p}
+
+{* Edit link for the page with id 1050 *}
+{editlink 1050}
+
+{* Edit link for the current $page *}
+{editlink}
+```
+
+The rendered link has no styling, you (the developer) should take care of this.
+
+The macro can't be used as an n:macro.
+
+
 ## iff
 
 An IF condition that sets a variable "$x" to the value of the condition. In the example below "$x" will be "$page->body", making easier to replace "body" if you need for example "title" instead.
@@ -17,6 +48,7 @@ An IF condition that sets a variable "$x" to the value of the condition. In the 
     {$x|noescape}
 {/iff}
 ```
+
 
 ## minify
 
