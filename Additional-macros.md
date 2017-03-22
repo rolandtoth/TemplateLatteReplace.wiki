@@ -4,7 +4,7 @@ The module comes with a few helper macros. If you don't need them you can disabl
 
 ## editlink
 
-Renders a link to open the admin and edit the page in question.
+Renders a link to open the admin and edit the page passes. The link is visible only to users having the right to edit the page.
 
 **Parameters**:
 
