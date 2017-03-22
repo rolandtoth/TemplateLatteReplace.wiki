@@ -20,13 +20,13 @@ An IF condition that sets a variable "$x" to the value of the condition. In the 
 
 ## minify
 
-Minifies markup by removing whitespace and optionally perform other tweaks. Can be applied partially to sections or individual HTML tags.
+Minifies markup by removing whitespace and optionally performs other tweaks. Can be applied partially to sections or individual HTML tags.
 
-By default the macro removes whitespace between HTML tags. One space between tags on the same line will be preserved to handle situations like bold text followed by italic.
+By default the macro removes whitespace between HTML tags that are not on the same line to handle situations like bold text followed by italic.
 
 **Experimental features**
 
-If the parameter `true` is passed the macro will perform additional minifications, eg. remove quotes from attributes that has no spaces or remove default attributes like `type="text"`.
+If the parameter `true` is passed the macro will perform additional minifications, eg. removing quotes from attributes that has no spaces or removing default attributes like `type="text"`.
 
 Applying as an n:macro:
 
