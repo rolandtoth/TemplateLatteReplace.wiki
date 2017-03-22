@@ -58,7 +58,7 @@ By default the macro removes whitespace between HTML tags that are not on the sa
 
 **Experimental features**
 
-If the parameter `true` is passed the macro will perform additional minifications, eg. removing quotes from attributes that has no spaces or removing default attributes like `type="text"`.
+If the parameter `true` is passed the macro will perform additional minifications, eg. removing quotes from attributes that has no spaces or removing default attributes like `type="text"`. According to the markup these tweaks can lead to undesired results so use it only on your own risk. For advanced minification check [ProCache](https://processwire.com/api/modules/procache/) (commercial) or [AIOM](http://modules.processwire.com/modules/all-in-one-minify/).
 
 Applying as an n:macro:
 
