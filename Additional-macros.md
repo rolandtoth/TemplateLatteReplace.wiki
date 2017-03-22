@@ -22,7 +22,7 @@ An IF condition that sets a variable "$x" to the value of the condition. In the 
 
 Minifies markup by removing whitespace and optionally performs other tweaks. Can be applied partially to sections or individual HTML tags.
 
-By default the macro removes whitespace between HTML tags that are not on the same line to handle situations like bold text followed by italic.
+By default the macro removes whitespace between HTML tags that are not on the same line to handle situations like bold text followed by italic. This is a safe way to reduce the overall size of the markup.
 
 **Experimental features**
 
@@ -33,6 +33,14 @@ Applying as an n:macro:
 ```php
 <div n:minify>
     ...
+</div>
+```
+
+Applying as an inner macro to remove whitespace between `li` elements:
+
+```php
+<ul n:inner-minify>
+    <li n:foreach="..."></li>
 </div>
 ```
 
