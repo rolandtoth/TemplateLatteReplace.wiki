@@ -11,11 +11,11 @@ Renders a link to open the admin and edit the page passes. The link is visible o
 - target: the Page to edit in the admin
 - text: text that appears on the link (default: `Edit`)
 - class: CSS class (default: `edit-link`)
-- target: same as the HTML target attribute (defaul: `_blank`)
+- targetAttr: the HTML target attribute (default: `_blank`)
 
 ```php
-{* all parameters: target Page, text to show, CSS class *}
-{editlink target => $p, text => 'Edit page', class => 'edit-link', target => '_blank'}
+{* all parameters with default values: target Page, text to show, CSS class *}
+{editlink target => $page, text => 'Edit', class => 'edit-link', targetAttr => '_blank'}
 
 {* Edit link for $p (ProcessWire page) *}
 {editlink target => $p}
