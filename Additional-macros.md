@@ -6,16 +6,18 @@ The module comes with a few helper macros. If you don't need them you can disabl
 
 Renders a link to open the admin and edit the page passed. The link is visible only to users having the right to edit the page.
 
+The macro can't be used as an n:macro.
+
 **Parameters**:
 
-- target: the Page to edit in the admin
-- text: text that appears on the link (default: `Edit`)
-- class: CSS class (default: `edit-link`)
-- targetAttr: the HTML target attribute (default: `_blank`)
+- target: the Page to edit in the admin. If it's the first parameter then can be passed simply as `$page` instead `target => $page`
+- text: text to appear on the link (default: `Edit`)
+- attrs: attributes to add, eg. class, data-attributes, inline style, link target, etc
+- urlparams: url parameters to append to the edit link url (string)
 
 ```php
-{* all parameters with default values: target Page, text to show, CSS class, target attribute *}
-{editlink target => $page, text => 'Edit', class => 'edit-link', targetAttr => '_blank'}
+{* all parameters with default values: target Page, text to show, attributes: CSS class, target and url parameters *}
+{editlink target => $page, text => 'Edit', attrs => 'class="edit-link" target="_blank"', urlparams => '?modal=1'}
 
 {* Edit link for $p (ProcessWire page) *}
 {editlink target => $p}
@@ -28,9 +30,39 @@ Renders a link to open the admin and edit the page passed. The link is visible o
 {editlink}
 ```
 
-The rendered link has no styling, you (the developer) should take care of this.
+**Styling**
 
-The macro can't be used as an n:macro.
+The rendered link has no styling, you (the developer) should take care of that.
+
+Example (needs the class `edit-link`, see Parameters above):
+
+```scss
+.edit-link {
+  all: initial;
+  text-indent: -9999px;
+  display: inline-block;
+  border: 5px solid transparent;
+  float: right;
+  width: 20px;
+  height: 20px;
+  opacity: 0.3;
+  z-index: 200;
+  background: transparent url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB5UlEQVRYR+3XO2gVURAG4C9iqTZa2Ina2KTRSkER1MJCa2ttYqfgE/EBPhLfjY0Iae1UbCwFFUEbsRJUBG0UREWxFBMGZkOy3HPvZXfhFsmBhYU9O/8//8z5d3bMiNfYiPEtCgL7sQtfcQ8/5qteUmAr9mLVECX6g3OFfbdwFJ+wFt+xGT+r/b0ITOFkbvo1BIEIGoTr6zaO4ArOYD3e5f3NEoHteJYZXcb/IQj02lKBRwKh0E58xjdM43SJwCQOplwzLcGP4wGeImI9wQR24HmJwB3sxqYOwG9kjA14ixVZ2mv9mrANgUr2yLwCD6zrOIZTuFpPrN6ETQkMAo+mXpB5lyVoDB4k2iowCPxElqDYUm0IVCZTqvlA8DYKhKuFtV6suWDVcEOBtyFwAPexDl9S3wq8rkgl/+v0gvNdHMO72IONGMfhNJkSeGB+xKM8knMcmvbAe6xJq16Nf2ky0Rel1RmBIP0hP1Zhs3G9wN8B7tkZgYYu3W0JmpBYUmBJgVDgIcIrij4QE9GhnIiajmO9GnR5DqThE2HfRQIxXL7MTRdazITzMZblYBrfhy14049APLuUk2tMu3Pjc5Nzl++EU4Zrns3YC0KV/gu2YR9WtgCuXv2Nx3jVK9ai+DXrK+LIFZgFWbWDIS5SaWwAAAAASUVORK5CYII=') center center no-repeat;
+  background-size: cover;
+}
+
+.edit-link:hover { opacity: 1; }
+```
+
+**Open edit link in a modal**
+
+To achieve this you'll need a JavaScript tool and adding `urlparams` and `attrs` to the edit link.
+
+For example this will generate a link that can be used together with [lightGallery.js](https://sachinchoolur.github.io/lightgallery.js/).
+
+```php
+{editlink $page, urlparams => '&modal=1', attrs => 'data-iframe="true"'}
+```
 
 
 ## iff
