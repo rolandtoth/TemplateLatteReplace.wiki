@@ -36,7 +36,7 @@ The rendered link has no styling, you (the developer) should take care of that.
 
 Example of adding icon-only links (needs the class `edit-link`, see Parameters above):
 
-```scss
+```css
 .edit-link {
   all: initial;
   text-indent: -9999px;
