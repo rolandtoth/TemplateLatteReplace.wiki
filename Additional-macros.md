@@ -32,7 +32,7 @@ The macro can't be used as an n:macro.
 
 **Styling**
 
-The rendered link has no styling, you (the developer) should take care of that.
+The rendered link has no styling, you (the developer) should take care of that with custom CSS.
 
 Example of adding icon-only links (needs the class `edit-link`, see Parameters above):
 
