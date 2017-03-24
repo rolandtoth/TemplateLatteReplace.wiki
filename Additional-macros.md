@@ -34,7 +34,7 @@ The macro can't be used as an n:macro.
 
 The rendered link has no styling, you (the developer) should take care of that.
 
-Example (needs the class `edit-link`, see Parameters above):
+Example of adding icon-only links (needs the class `edit-link`, see Parameters above):
 
 ```scss
 .edit-link {
