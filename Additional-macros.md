@@ -30,18 +30,18 @@ The macro can't be used as an n:macro.
 {editlink}
 ```
 
-**Set default values for parameters**
+**Setting defaults**
 
 You can set default parameters by creating a `$view->editlinkDefaults` array, eg. in `ready.php`:
 
 ```php
 $view->editlinkDefaults = array(
-    'text' => 'Edit page',
-    'attrs' => 'target="_blank"'
+    'text' => '#',
+    'attrs' => 'class="edit-link" target="_blank"'
 );
 ```
 
-This way all edit links will have "Edit page" text by default and open in a new window by default. Setting parameters on individual edit links will override these settings.
+This way all edit links will have "Edit page" text and "edit-link" class by default and open in a new window. Setting parameters on individual edit links will override these.
 
 **Styling**
 
