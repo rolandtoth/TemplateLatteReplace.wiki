@@ -4,7 +4,7 @@ The module comes with a few helper macros. If you don't need them you can disabl
 
 ## editlink
 
-Renders a link to open the admin and edit the page passed. The link is visible only to users having the right to edit the page.
+Renders a link to open the admin and edit the page passed as a parameter. The edit link will be visible only to users having the right to edit the page.
 
 The macro can't be used as an n:macro.
 
@@ -29,6 +29,19 @@ The macro can't be used as an n:macro.
 {* Edit link for the current $page *}
 {editlink}
 ```
+
+**Set default values for parameters**
+
+You can set default parameters by creating a `$view->editlinkDefaults` array, eg. in `ready.php`:
+
+```php
+$view->editlinkDefaults = array(
+    'text' => 'Edit page',
+    'attrs' => 'target="_blank"'
+);
+```
+
+This way all edit links will have "Edit page" text by default and open in a new window by default. Setting parameters on individual edit links will override these settings.
 
 **Styling**
 
