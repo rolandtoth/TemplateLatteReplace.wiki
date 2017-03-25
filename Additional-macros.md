@@ -45,12 +45,12 @@ This way all edit links will have "Edit page" text and "edit-link" class by defa
 
 **Styling**
 
-The rendered link has no styling, you (the developer) should take care of that with custom CSS.
+The rendered link has no styling, you (the developer) should take care of that with custom CSS. By default the macro adds a `data-editlink` attribute that you can use as a selector.
 
 Example of adding icon-only links (needs the class `edit-link`, see Parameters above):
 
 ```css
-.edit-link {
+[data-editlink] {
   all: initial;
   text-indent: -9999px;
   display: inline-block;
