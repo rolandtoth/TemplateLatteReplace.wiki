@@ -183,6 +183,18 @@ Requires a few lines of additional CSS, see below.
 <div class="embed-wrap video"><div style="padding-bottom:56.25%"><iframe width="560" height="315" data-src="https://www.youtube.com/embed/IHqnLQy9R1A" class="lazyload" allowfullscreen></iframe></div></div>
 ```
 
+### Default values
+
+You can set default values by adding a `$view->embediframeDefaults` array, eg. in ready.php file:
+
+```php
+$view->embediframeDefaults = array(
+    'width'    => 600,
+    'height'   => 480,
+    'wrapAttr' => 'class="iframe-wrapper"',
+);
+```
+
 ### Tips
 
 - adjust the wrapper element width to set the iframe width (in CSS)
@@ -338,7 +350,7 @@ $view->customPaginationSettings = array(
 );
 ```
 
-**Default values**
+### Default values
 
 You can set common default values by creating a `$view->renderPagerDefaults` array, eg. in ready.php file. This way all pagers will use these settings but you can override them individually in view files if needed.
 
