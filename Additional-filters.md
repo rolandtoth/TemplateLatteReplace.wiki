@@ -338,6 +338,17 @@ $view->customPaginationSettings = array(
 );
 ```
 
+**Default values**
+
+You can set common default values by creating a `$view->renderPagerDefaults` array, eg. in ready.php file. This way all pagers will use these settings but you can override them individually in view files if needed.
+
+```php
+$view->renderPagerDefaults = array(
+    'nextItemLabel' => 'Next',
+    'previousItemLabel' => 'Prev'
+);
+```
+
 
 ## sanitize
 
