@@ -90,6 +90,17 @@ Pass an array of options to fine-tune:
 </div>
 ```
 
+### Default values
+
+You can set default values by adding a `$view->breadcrumbDefaults` array, eg. in ready.php file:
+
+```php
+$view->breadcrumbDefaults = array(
+    'addHome'    => false,
+    'addAttributes'   => true
+);
+```php
+
 
 ## consolelog
 
