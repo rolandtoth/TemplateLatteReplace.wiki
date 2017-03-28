@@ -227,7 +227,8 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 
 Explode lines of a textarea field into an array.
 
-If a separator is present an associative array is returned.
+If a separator is present an associative array is returned. Default separator is `=` which can be modified (see examples below).
+
 Empty lines and lines starting with "//" are skipped.
 
 _Example 1: simple array_
@@ -262,6 +263,8 @@ phone = 123456789
     {$key}: {$value}
 </p>
 ```
+
+Use `$my_field|getlines:':'` to change the separator to `:` (or anything else).
 
 
 ## getpage
