@@ -230,11 +230,14 @@ Explode lines of a textarea field into an array.
 If a separator is present an associative array is returned.
 Empty lines and lines starting with "//" are skipped.
 
-Example 1: simple array
+_Example 1: simple array_
+
+Textarea field content:
 
 ```txt
 Maria
 John
+// Peter (will be skipped)
 Benedict
 ```
 
@@ -244,12 +247,14 @@ Benedict
 </p>
 ```
 
-Example 2: associative array
+_Example 2: associative array_
+
+Textarea field content:
 
 ```txt
 sitename = My Site
 phone = 123456789
-// facebook_id = 54546464646
+// facebook_id = 54546464646 (will be skipped)
 ```
 
 ```php
