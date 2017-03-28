@@ -223,6 +223,42 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 ```
 
 
+## getlines
+
+Explode lines of a textarea field into an array.
+
+If a separator is present an associative array is returned.
+Empty lines and lines starting with "//" are skipped.
+
+Example 1: simple array
+
+```txt
+Maria
+John
+Benedict
+```
+
+```php
+<p n:foreach="($my_field|getlines) as $value">
+    {$value}
+</p>
+```
+
+Example 2: associative array
+
+```txt
+sitename = My Site
+phone = 123456789
+// facebook_id = 54546464646
+```
+
+```php
+<p n:foreach="($my_field|getlines) as $key => $value">
+    {$key}: {$value}
+</p>
+```
+
+
 ## getpage
 
 This is a "filter" version of the macro "page" (see above) that makes really easy to reference a page by ID or selector.
@@ -232,12 +268,6 @@ Note: use parenthesis to access the returned Page object's methods.
 ```php
 <p>
     {(1|getpage)->title}
-</p>
-```
-
-```php
-<p>
-    {(1|getpage)->getLanguageValue('de', 'title')}
 </p>
 ```
 
@@ -267,6 +297,18 @@ Simply returns the given PageArray's parent page, eg. when using with getpages f
 <p>
     {('template=portfolio-items'|getpages|getparent)->title}
 </p>
+```
+
+
+## imageattrs
+
+Adds width, height and alt attributes to an image.
+
+By default the filter adds an "alt" attribute with image description or an empty tag if no description is provided. To disable add `-alt` to the first parameter.
+
+```php
+<img src="{$page->img_field}" {$page->img_field|imageattrs|noescape} />
+<img src="{$page->img_field}" {$page->img_field|imageattrs:'-alt'|noescape} />
 ```
 
 
