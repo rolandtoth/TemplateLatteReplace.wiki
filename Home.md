@@ -473,7 +473,7 @@ You can also use "_p" (single underscore) as an alias for "__p".
 
 ### Default translations on a non-multilanguage site
 
-From v0.4.3 it is possible to translate strings even if the site is non-multilanguage. Such situation may occur eg. when using partials from another project that has translation "keys" instead literal strings. In such cases you can add a $config->default_translations associative array and set translations there. Use nested arrays for strings with contexts.
+From v0.4.3 it is possible to translate strings even if the site is non-multilanguage. Such situation can occur eg. when using partials from another project that has translation "keys" instead literals. In such cases you can add a `$config->default_translations` associative array and set translations there. Use nested arrays for strings with contexts.
 
 ```php
 // _t('phone_number');
