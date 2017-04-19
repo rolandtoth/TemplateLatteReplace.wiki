@@ -249,7 +249,7 @@ if ($page->id == 1035) {
 This will load "views/services.latte" instead. This feature enables dynamic switching of view files, so you can use the same (php) template for multiple pages and render different view files for example.
 
 
-####Disable prepending template path and view directory to viewFile
+#### Disable prepending template path and view directory to viewFile
 
 If viewFile begins with "//", templates path and viewDir will be not prepended. The starting "//" is removed from the $viewFile by the module. This can be useful when you need to place latte files outside the views directory set in module config.
 
@@ -258,7 +258,7 @@ If viewFile begins with "//", templates path and viewDir will be not prepended. 
 $view->viewFile = '//' . $config->paths->root . 'archives.latte';
 ```
 
-####Return JSON encoded markup
+#### Return JSON encoded markup
 
 Using $view->json_encode will instruct the module to return JSON encoded string (markup). This can be beneficial for ajax responses, for example.
 
