@@ -534,7 +534,7 @@ book', 'Books'}
 
 so it won't appear translated any more. You'll have to remove the line breaks manually (for now).
 
-## Module settings
+## Module options
 
 ### API variable
 
@@ -547,6 +547,10 @@ Directory name for .latte" files (relative to site/templates).
 ### Default layout file
 
 The base layout file that all views will use.
+
+### Default textdomain
+
+The default textdomain file used for translations, eg. `/site/ready.php` or `/site/templates/_strings.php`.
 
 ### Options
 
