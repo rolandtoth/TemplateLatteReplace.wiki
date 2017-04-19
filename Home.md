@@ -471,6 +471,23 @@ $title = __p('%s orange', '%s oranges', $count, array('clockwork'));
 
 You can also use "_p" (single underscore) as an alias for "__p".
 
+### Default translations on a non-multilanguage site
+
+From v0.4.3 it is possible to translate strings even if the site is non-multilanguage. Such situation may occur eg. when using partials from another project that has translation "keys" instead literal strings. In such cases you can add a $config->default_translations associative array and set translations there. Use nested arrays for strings with contexts.
+
+```php
+// _t('phone_number');
+// _t('please_add_at_least_%d_characters', 'Forms');
+
+// ready.php or config.php
+$config->default_translations = array(
+    'phone_number' => 'Phone number',
+    'Forms' => array(
+        'please_add_at_least_%d_characters' => 'Please add at least %d characters'
+    )
+);
+```
+
 ## IDE and editor settings
 
 ### PhpStorm
@@ -536,6 +553,7 @@ The base layout file that all views will use.
 - Load additional macros: whether to include additional macros (from v2.4)
 - Load additional filters: whether to include additional filters (from v2.4)
 - Use latte extension: if checked, you can remove PHP tempate files and use only Latte files (from v2.5). Note: `admin.php` must be renamed to `admin.latte` if you check this (or alternatively create `admin.latte` file next to `admin.php` and add `require('./admin.php');` to it). For PHP logic you can still use ready.php (or _init.php) and use conditionals to target specific templates (eg. `if($page->template == 'basic-page')`).
+- Disable `noescape` filter: if you want to get rid of Latte's default Cross-Site-Scripting protection, check this. This way you can write templates without needing to add the noescape filter. (from v0.4.3)
 
 ### Clear cache
 
