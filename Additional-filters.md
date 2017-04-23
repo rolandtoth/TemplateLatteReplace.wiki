@@ -150,6 +150,7 @@ Requires a few lines of additional CSS, see below.
 - **attr**: attributes to add to the `iframe` tag
 - **wrapAttr**: attributes to add to the wrapper tag. Note: overrides the default `class="embed-wrap"` attribute
 - **srcAttr**: use this to change the default `src` tag to something else, eg. `data-src` for lazy loading purposes
+- **urlParams**: use to add extra parameters to the source url, eg. "?autoplay=1" for videos
 
 
 ```php
