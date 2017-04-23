@@ -101,6 +101,8 @@ Adds some classes to the element (preferably to the "body") reflecting the page 
 <body class="{$page|bodyclass}">
 ```
 
+You can also add custom classes using "$page->bodyclass" (string or array). Note that currently custom body classes will overwrite each other when used more than one times so you need to manually ensure to get around this, eg. creating an array and appending items).
+
 
 ## breadcrumb
 
