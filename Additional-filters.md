@@ -268,6 +268,15 @@ phone = 123456789
 Use `$my_field|getlines:':'` to change the separator to `:` (or anything else).
 
 
+## getembedurl
+
+Retrieves embed url from video urls. Currently Youtube and Vimeo are supported. Can be useful to use with `embediframe` filter.
+
+```php
+{$page->video_url|getembedurl|embediframe}
+```
+
+
 ## getpage
 
 This is a "filter" version of the macro "page" (see above) that makes really easy to reference a page by ID or selector.
