@@ -265,6 +265,8 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 
 Explode lines of a textarea field into an array.
 
+A filter can be added to retrieve specific items only.
+
 If a separator is present an associative array is returned. Default separator is `=` which can be modified (see examples below).
 
 Empty lines and lines starting with "//" are skipped.
@@ -296,13 +298,22 @@ phone = 123456789
 // facebook_id = 54546464646 (will be skipped)
 ```
 
+Use comma-separated values to add filters. Only matching items will be retrieved:
+
+```php
+<p n:foreach="($my_field|getlines:'facebook,linkedin') as $social">
+    {$social}
+</p>
+```
+
+
 ```php
 <p n:foreach="($my_field|getlines) as $key => $value">
     {$key}: {$value}
 </p>
 ```
 
-Use `$my_field|getlines:':'` to change the separator to `:` (or anything else).
+Use `$my_field|getlines:'',':'` to change the separator to `:` (or anything else).
 
 
 ## getembedurl
