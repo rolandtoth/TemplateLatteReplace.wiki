@@ -81,7 +81,7 @@ Requires lazysizes.js and ls.bgset.js added manually and adding the "lazyload" c
 Parameter `$divisor` can be used to set the placeholder size (defaults to 4).
 
 ```php
-<div src="{$page->images->first()->width(900)|bgset:3|noescape}" class="lazyload"></div>
+<div {$page->images->first()->width(900)|bgset:3|noescape} class="lazyload"></div>
 // output:
 // <div style="background-image: url('/site/assets/files/1/image.200x75.jpg')" data-bgset="/site/assets/files/1/image.600x225.jpg" class="lazyload"></div>
 ```
