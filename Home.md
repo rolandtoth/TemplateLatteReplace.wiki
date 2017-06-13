@@ -492,7 +492,7 @@ $config->default_translations = array(
 
 ### PhpStorm
 
-PhpStorm has Nette and Latte plugins, but unfortunately the Latte plugin breaks the HTML autocomplete feature in Latte files. This can be solved by setting the “.latte” extension to be perceived as a Smarty file (see “File Types” in the Settings).
+PhpStorm has [Nette](https://plugins.jetbrains.com/plugin/7231-nette-framework-helpers) and [Latte](https://plugins.jetbrains.com/plugin/7457-latte) plugins, but unfortunately the Latte plugin breaks the HTML autocomplete feature in Latte files. This can be solved by setting the “.latte” extension to be perceived as a Smarty file (see “File Types” in the Settings).
 
 Additionally, add Latte tag attributes to HTML Inspections to make them available in autocomplete.
 
