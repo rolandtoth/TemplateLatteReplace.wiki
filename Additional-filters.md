@@ -250,6 +250,18 @@ $view->embediframeDefaults = array(
 - to lazyload iframes width [LazySizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src` (plus include lazysizes.js too)
 
 
+## first, last
+
+Returns the first or last item of an array.
+
+```php
+<p>
+    {$myArray|first}
+    {$myArray|last}
+</p>
+```
+
+
 ## get
 
 Provides an easy way to get a field value of a page. Defaults to the "title" field. Using this filter eliminates the need of the extra parenthesis.
