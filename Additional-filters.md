@@ -252,7 +252,7 @@ $view->embediframeDefaults = array(
 
 ## first, last
 
-Returns the first or last item of an array.
+Returns the first or last item of an array. If the data supplied is not an array, returns the original data.
 
 ```php
 <p>
