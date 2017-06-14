@@ -315,6 +315,21 @@ Use comma-separated values to add filters. Only matching items will be retrieved
 
 Use `$my_field|getlines:'',':'` to change the separator to `:` (or anything else).
 
+**Multilanguage support**
+
+Multilanguage is supported via InputfieldTextareaLanguage.
+
+From v047 it is possible to fallback to the default language. If you need this, apply the filter on an array (of page ID and a field name):
+
+```php
+<p n:foreach="(array(1, 'settings')|getlines:'facebook,linkedin') as $social">
+    {$social}
+</p>
+```
+
+The example above will use facebook and linkedin values from the "default" language of the textarea if they were not found in the current language. This also means that you can set common data in the "default" language, no need to duplicate them in each languages.
+
+
 
 ## getembedurl
 
