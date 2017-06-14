@@ -279,7 +279,9 @@ Explode lines of a textarea field into an array, optionally with a filter to ret
 
 If a separator is present in the source data then an associative array is returned. Default separator is `=` which can be modified (see below).
 
-Empty lines and lines starting with "//" are skipped.
+Empty lines and lines starting with "//" will be skipped.
+
+The filter always returns an array (even if empty) so use a foreach to display data, or use `first` or `last` filters.
 
 _Example 1: simple array_
 
