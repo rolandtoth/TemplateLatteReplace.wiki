@@ -263,11 +263,9 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 
 ## getlines
 
-Explode lines of a textarea field into an array.
+Explode lines of a textarea field into an array, optionally with a filter to retrieve specific items only.
 
-A filter can be added to retrieve specific items only.
-
-If a separator is present an associative array is returned. Default separator is `=` which can be modified (see examples below).
+If a separator is present in the source data then an associative array is returned. Default separator is `=` which can be modified (see below).
 
 Empty lines and lines starting with "//" are skipped.
 
@@ -306,7 +304,6 @@ Use comma-separated values to add filters. Only matching items will be retrieved
 </p>
 ```
 
-
 ```php
 <p n:foreach="($my_field|getlines) as $key => $value">
     {$key}: {$value}
@@ -317,9 +314,7 @@ Use `$my_field|getlines:'',':'` to change the separator to `:` (or anything else
 
 **Multilanguage support**
 
-Multilanguage is supported via InputfieldTextareaLanguage.
-
-From v047 it is possible to fallback to the default language. If you need this, apply the filter on an array (of page ID and a field name):
+Multilanguage is supported via InputfieldTextareaLanguage. However, if you need fallback to the default language you have to supply an array (pageID, fieldname) instead of field data (available from v0.4.7).
 
 ```php
 <p n:foreach="(array(1, 'settings')|getlines:'facebook,linkedin') as $social">
@@ -327,7 +322,7 @@ From v047 it is possible to fallback to the default language. If you need this, 
 </p>
 ```
 
-The example above will use facebook and linkedin values from the "default" language of the textarea if they were not found in the current language. This also means that you can set common data in the "default" language, no need to duplicate them in each languages.
+The example above will use facebook and linkedin values from the "default" language of the "settings" textarea if they were not found in the current language (using the "Home" page, id 1). This also means that you can set common data in the "default" language, no need to duplicate them in each languages.
 
 
 
