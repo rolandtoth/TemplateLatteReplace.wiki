@@ -324,7 +324,7 @@ Multilanguage is supported via InputfieldTextareaLanguage. However, if you need 
 
 The example above will use facebook and linkedin values from the "default" language of the "settings" textarea if they were not found in the current language (using the "Home" page, id 1). This also means that you can set common data in the "default" language, no need to duplicate them in each languages.
 
-Tip: for site-wide data it's a good practice to set a variable in ready.php to make it easier to use in view files:
+Tip: for site-wide settings set up a variable in ready.php so you can use it easily in views:
 
 ```php
 // ready.php
