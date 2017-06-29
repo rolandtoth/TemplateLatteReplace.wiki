@@ -65,7 +65,7 @@ Example of adding icon-only links (needs the class `edit-link`, see Parameters a
   background-size: cover;
 }
 
-[data-editlink]:hover { opacity: 1; }
+[data-editlink]:hover { opacity: 1; cursor: pointer; }
 ```
 
 **Open edit link in a modal**
