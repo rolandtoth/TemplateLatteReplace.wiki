@@ -586,14 +586,22 @@ Generate image variations and markup for the "data-srcset" attribute (requires [
 
 You'll need to add the `lazyload` class to the image to make Lazysizes work, and also the `data-sizes` tag. If you need a low quality placeholder or a fallback image in a noscript tag you will have to generate them manually.
 
+Example:
+
 ```php
-<img data-srcset="{$page->images->first()|srcset:'540x320,*3,/2', array('upscaling'=>true)|noescape}" data-sizes="auto" class="lazyload" alt=""/>
+<img data-srcset="{$page->images->first()|srcset:'540x320,*3,/2'|noescape}" data-sizes="auto" class="lazyload" alt=""/>
 ```
 
 Generated markup:
 
 ```html
 <img data-srcset="/site/assets/files/1170/img.270x160.jpg 270w,/site/assets/files/1170/img.540x320.jpg 540w,/site/assets/files/1170/img.1620x960.jpg 1620w" data-sizes="auto" class="lazyload" alt=""/>
+```
+
+Image resize options array can be passed as optional second parameter (read more [here](https://processwire.com/api/fieldtypes/images/)):
+
+```php
+<img data-srcset="{$page->images->first()|srcset:'1200x600,/2,/4', array('upscaling'=>true)|noescape}" data-sizes="auto" class="lazyload" alt=""/>
 ```
 
 Note that the following CSS rule should be present if you are using data-sizes="auto": `img[data-sizes="auto"] { display: block; width: 100%; }` (read more at the [Lazysizes](https://github.com/aFarkas/lazysizes) documentation).
