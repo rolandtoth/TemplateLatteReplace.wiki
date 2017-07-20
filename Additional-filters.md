@@ -573,6 +573,33 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 ```
 
 
+## srcset
+
+Generate image variations and markup for the "data-srcset" attribute (requires [LazySizes](https://github.com/aFarkas/lazysizes)).
+
+**How to pass image sets**
+
+- image sizes need to be passed in a width x height format, eg. `540x320`.
+- separate image sizes in a set with a comma, eg. `540x320,270x160`
+- use `0` for width or height if you don't want to restrict it, eg. `800x0` or `0x640`
+- multipliers or dividers can be used, eg. `300x200,*3,/2`. Here the second set will be `900x600`, the third one `150x100`. The filter will rearrange the sets in the final markup (from smallest to largest)
+- the first image set must be explicitly set with number
+
+You'll need to add the `lazyload` class to the image to make LazySizes work, and also the `data-sizes` tag. If you need a low quality placeholder or a fallback image in a noscript tag you will have to generate them manually.
+
+```php
+<img data-srcset="{$page->images->first()|srcset:'540x320,*3,/2', array('upscaling'=>true)|noescape}" data-sizes="auto" class="lazyload" alt=""/>
+```
+
+Generated markup:
+
+```html
+<img data-srcset="/site/assets/files/1170/img.270x160.jpg 270w,/site/assets/files/1170/img.540x320.jpg 540w,/site/assets/files/1170/img.1620x960.jpg 1620w" data-sizes="auto" class="lazyload" alt="">
+```
+
+Note that the following CSS rule should be present if you are using data-sizes="auto": `img[data-sizes="auto"] { display: block; width: 100%; }` (read more at the [LazySizes](https://github.com/aFarkas/lazysizes) documentation).
+
+
 ## surround
 
 Surround item or array of items with html tag. The angle brackets can be included or excluded around html tags.
