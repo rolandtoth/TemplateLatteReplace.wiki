@@ -219,6 +219,16 @@ Latte builds a php file from .latte files and use them until the source .latte f
 
 Note that in the standalone version of Latte cannot use the "{cache}" macro. You should use ProcessWire's markup cache instead.
 
+#### How to clear the cache
+
+Until version 0.4.9 the only way to clear cache was visiting the module's settings page and checking the "Clear cache" checkbox and save the module.
+
+From v0.4.9 you can append a "clearcache" GET parameter to the URL to clear the cache (for SuperUsers only).
+
+#### Cache location
+
+The module's cache is located in `/site/assets/cache/TemplateLatteReplace`. It is safe to clear or remove this directory.
+
 
 ### Using PHP in latte files
 
