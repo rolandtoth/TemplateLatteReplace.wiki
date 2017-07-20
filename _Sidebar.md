@@ -1,4 +1,4 @@
-## [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
+### [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
 
 ### Additional macros
 
