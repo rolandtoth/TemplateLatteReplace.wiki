@@ -285,6 +285,12 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 ```
 
 
+## getline
+
+Same as the `getlines` filter but retrieves only one item of an array.
+
+
+
 ## getlines
 
 Explode lines of a textarea field into an array, optionally with a filter to retrieve specific items only.
@@ -293,7 +299,7 @@ If a separator is present in the source data then an associative array is return
 
 Empty lines and lines starting with "//" will be skipped.
 
-The filter always returns an array (even if empty) so use a foreach to display data, or use `first` or `last` filters.
+The filter always returns an array (even if empty) so use a foreach to display data, or use `first` or `last` filters. From v049 you can use the `getline` filter instead to retrieve only one line.
 
 _Example 1: simple array_
 
