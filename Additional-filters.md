@@ -1,6 +1,6 @@
-The module comes with additional helper filters. Some of them are ProcessWire-specific or included only for demonstration purposes.
+The module comes with additional helper filters besides the [built-in ones](https://latte.nette.org/en/filters). Some of them are ProcessWire-specific or included only for demonstration purposes. If you don't need them you can disable in the module's settings page.
 
-If you don't need them you can disable in the module's settings page.
+## Filters
 
 - [activeclass](#activeclass)
 - [append, prepend](#append--prepend)
@@ -9,15 +9,9 @@ If you don't need them you can disable in the module's settings page.
 - [bgset](#bgset)
 - [bodyclass](#bodyclass)
 - [breadcrumb](#breadcrumb)
-  * [Default values](#default-values)
 - [count](#count)
 - [default](#default)
 - [embediframe](#embediframe)
-  * [Parameters (array):](#parameters--array--)
-  * [CSS:](#css-)
-  * [Generated markup](#generated-markup)
-  * [Default values](#default-values-1)
-  * [Tips](#tips)
 - [embedyoutube](#embedyoutube)
 - [first, last](#first--last)
 - [get](#get)
@@ -35,7 +29,6 @@ If you don't need them you can disable in the module's settings page.
 - [onlynumbers](#onlynumbers)
 - [protectemail](#protectemail)
 - [renderpager](#renderpager)
-  * [Default values](#default-values-2)
 - [sanitize](#sanitize)
 - [srcset](#srcset)
 - [surround](#surround)
