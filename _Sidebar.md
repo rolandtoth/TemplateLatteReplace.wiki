@@ -5,12 +5,12 @@
 
 ### Additional macros
 
-- [editlink](https://github.com/rolandtoth/TemplateLatteReplace/wiki#editlink)
-- [iff](#iff)
-- [minify](#minify)
-- [page](#page)
-- [pages](#pages)
-- [setvar](#setvar)
+- [editlink](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#editlink)
+- [iff](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#iff)
+- [minify](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#minify)
+- [page](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#page)
+- [pages](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#pages)
+- [setvar](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#setvar)
 
 
 ### Additional filters
