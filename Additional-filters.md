@@ -249,6 +249,21 @@ $view->embediframeDefaults = array(
 - to lazyload iframes width [Lazysizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src` (plus include lazysizes.js too)
 
 
+
+## embedyoutube
+
+Generates markup for the [Light Youtube Embed](https://www.labnol.org/internet/light-youtube-embeds/27941/) method.
+
+You'll need to add the JavaScript and CSS from the site linked above.
+
+```php
+{$page->youtube_link|embedyoutube}
+```
+
+The filter handles standard youtube URLs and playlist URLs too.
+
+
+
 ## first, last
 
 Returns the first or last item of an array. If the data supplied is not an array, returns the original data.
