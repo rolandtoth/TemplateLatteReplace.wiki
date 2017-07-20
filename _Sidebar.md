@@ -1,3 +1,5 @@
+## [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
+
 ### Additional macros
 
 - [editlink](#editlink)
