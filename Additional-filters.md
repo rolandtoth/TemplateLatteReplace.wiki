@@ -73,7 +73,7 @@ Adds an inline style with background-image: url(...).
 
 ## bgset
 
-Adds `data-bgset` tag to elements to be used with [LazySizes bgset plugin](https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/bgset). 
+Adds `data-bgset` tag to elements to be used with [Lazysizes bgset plugin](https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/bgset). 
 
 Requires lazysizes.js and ls.bgset.js added manually and adding the "lazyload" class to the element. For IE11 [respimage polyfill](https://github.com/aFarkas/respimage) is also needed.
 
@@ -246,7 +246,7 @@ $view->embediframeDefaults = array(
 ### Tips
 
 - adjust the wrapper element width to set the iframe width (in CSS)
-- to lazyload iframes width [LazySizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src` (plus include lazysizes.js too)
+- to lazyload iframes width [Lazysizes](https://github.com/aFarkas/lazysizes) add the class `lazyload` and set `srcAttr` to `data-src` (plus include lazysizes.js too)
 
 
 ## first, last
@@ -440,7 +440,7 @@ By default the filter adds an "alt" attribute with image description or an empty
 
 ## lazy
 
-Adds `data-src` tag to img tag to be used with [LazySizes](https://github.com/aFarkas/lazysizes). 
+Adds `data-src` tag to img tag to be used with [Lazysizes](https://github.com/aFarkas/lazysizes). 
 
 Requires lazysizes.js added manually and adding the "lazyload" class to the image. For IE11 [respimage polyfill](https://github.com/aFarkas/respimage) is also needed.
 
@@ -574,7 +574,7 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
 ## srcset
 
-Generate image variations and markup for the "data-srcset" attribute (requires [LazySizes](https://github.com/aFarkas/lazysizes)).
+Generate image variations and markup for the "data-srcset" attribute (requires [Lazysizes](https://github.com/aFarkas/lazysizes)).
 
 **Image sizes**
 
@@ -584,7 +584,7 @@ Generate image variations and markup for the "data-srcset" attribute (requires [
 - multipliers or divisors can be used, eg. `300x200,*3,/2`. Here the second set will be `900x600`, the third one `150x100`. The filter will rearrange the sets in the final markup (from smallest to largest)
 - the first image size in a set should not be a multiplier nor a divisor
 
-You'll need to add the `lazyload` class to the image to make LazySizes work, and also the `data-sizes` tag. If you need a low quality placeholder or a fallback image in a noscript tag you will have to generate them manually.
+You'll need to add the `lazyload` class to the image to make Lazysizes work, and also the `data-sizes` tag. If you need a low quality placeholder or a fallback image in a noscript tag you will have to generate them manually.
 
 ```php
 <img data-srcset="{$page->images->first()|srcset:'540x320,*3,/2', array('upscaling'=>true)|noescape}" data-sizes="auto" class="lazyload" alt=""/>
@@ -596,7 +596,7 @@ Generated markup:
 <img data-srcset="/site/assets/files/1170/img.270x160.jpg 270w,/site/assets/files/1170/img.540x320.jpg 540w,/site/assets/files/1170/img.1620x960.jpg 1620w" data-sizes="auto" class="lazyload" alt="">
 ```
 
-Note that the following CSS rule should be present if you are using data-sizes="auto": `img[data-sizes="auto"] { display: block; width: 100%; }` (read more at the [LazySizes](https://github.com/aFarkas/lazysizes) documentation).
+Note that the following CSS rule should be present if you are using data-sizes="auto": `img[data-sizes="auto"] { display: block; width: 100%; }` (read more at the [Lazysizes](https://github.com/aFarkas/lazysizes) documentation).
 
 
 ## surround
