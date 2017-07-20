@@ -1,5 +1,5 @@
 
-The module comes with a few helper macros. If you don't need them you can disable in the module's settings page.
+The module comes with a few helper macros besides the [built-in ones](https://latte.nette.org/en/macros). If you don't need them you can disable in the module's settings page.
 
 
 ## editlink
