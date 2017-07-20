@@ -5,7 +5,7 @@
 
 ### Additional macros
 
-- [editlink](#editlink)
+- [editlink](https://github.com/rolandtoth/TemplateLatteReplace/wiki#editlink)
 - [iff](#iff)
 - [minify](#minify)
 - [page](#page)
