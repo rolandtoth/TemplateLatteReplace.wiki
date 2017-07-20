@@ -1,7 +1,7 @@
 ### General
 
 - [Module documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
-- [Nette Latte documentation](https://latte.nette.org/)
+- [Nette Latte](https://latte.nette.org/)
 
 
 ### Additional macros
