@@ -1,6 +1,6 @@
 ### General
 
-- [Module documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
+- [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
 - [ProcessWire forum topic](https://processwire.com/talk/topic/13168-module-template-latte-replace/)
 - [ProcessWire Modules Directory](http://modules.processwire.com/modules/template-latte-replace/)
 - [Nette Latte](https://latte.nette.org/)
