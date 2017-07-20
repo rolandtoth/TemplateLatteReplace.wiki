@@ -1,40 +1,5 @@
 The module comes with additional helper filters besides the [built-in ones](https://latte.nette.org/en/filters). Some of them are ProcessWire-specific or included only for demonstration purposes. If you don't need them you can disable in the module's settings page.
 
-## Filters list
-
-- [activeclass](#activeclass)
-- [append, prepend](#append--prepend)
-- [bd, bdl, d](#bd--bdl--d)
-- [bgimage](#bgimage)
-- [bgset](#bgset)
-- [bodyclass](#bodyclass)
-- [breadcrumb](#breadcrumb)
-- [count](#count)
-- [default](#default)
-- [embediframe](#embediframe)
-- [embedyoutube](#embedyoutube)
-- [first, last](#first--last)
-- [get](#get)
-- [getlines](#getlines)
-- [getembedurl](#getembedurl)
-- [getpage](#getpage)
-- [getpages](#getpages)
-- [getparent](#getparent)
-- [group](#group)
-- [imageattrs](#imageattrs)
-- [lazy](#lazy)
-- [list](#list)
-- [localname](#localname)
-- [niceurl](#niceurl)
-- [onlynumbers](#onlynumbers)
-- [protectemail](#protectemail)
-- [renderpager](#renderpager)
-- [sanitize](#sanitize)
-- [srcset](#srcset)
-- [surround](#surround)
-- [truncatehtml](#truncatehtml)
-
-
 ## activeclass
 
 Adds an 'active' class if the Page passed is the current page, or it is a children of the parent page (multi-level). Useful for navigation items or sliders for example. You can change the default className to another one by passing it as a parameter (added using  ":'current'" in the following snippet). Note that you need to take care of the spaces if you use another classes on the element.
