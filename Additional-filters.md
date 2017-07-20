@@ -580,7 +580,7 @@ Generate image variations and markup for the "data-srcset" attribute (requires [
 
 - image sizes need to be in a width x height format, eg. `540x320`.
 - separate set of image sizes with a comma, eg. `540x320,270x160`
-- use `0` if you would like to keep the existing image ration, eg. `800x0` or `0x640`
+- use `0` if you would like to keep the existing image ratio, eg. `800x0` or `0x640`
 - multipliers or divisors can be used, eg. `300x200,*3,/2`. Here the second set will be `900x600`, the third one `150x100`. The filter will rearrange the sets in the final markup (from smallest to largest)
 - the first image size in a set should not be a multiplier nor a divisor
 
