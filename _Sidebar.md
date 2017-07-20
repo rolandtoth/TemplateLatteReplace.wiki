@@ -1,4 +1,7 @@
-### [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
+### Documentation
+
+- [Wiki](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
+
 
 ### Additional macros
 
@@ -8,6 +11,7 @@
 - [page](#page)
 - [pages](#pages)
 - [setvar](#setvar)
+
 
 ### Additional filters
 
