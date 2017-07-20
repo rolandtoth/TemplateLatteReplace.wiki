@@ -1,3 +1,12 @@
+### Additional macros
+
+- [editlink](#editlink)
+- [iff](#iff)
+- [minify](#minify)
+- [page](#page)
+- [pages](#pages)
+- [setvar](#setvar)
+
 ### Additional filters
 
 - [activeclass](#activeclass)
