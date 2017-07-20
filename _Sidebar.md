@@ -28,6 +28,7 @@
 - [embedyoutube](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#embedyoutube)
 - [first, last](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#first--last)
 - [get](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#get)
+- [getline](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getline)
 - [getlines](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getlines)
 - [getembedurl](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getembedurl)
 - [getpage](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getpage)
