@@ -47,7 +47,7 @@ This way all edit links will have "Edit page" text and "edit-link" class by defa
 
 The rendered link has no styling, you (the developer) should take care of that with custom CSS. By default the macro adds a `data-editlink` attribute that you can use as a selector.
 
-Example of adding icon-only links (needs the class `edit-link`, see Parameters above):
+Example of adding icon-only links:
 
 ```css
 [data-editlink] {
