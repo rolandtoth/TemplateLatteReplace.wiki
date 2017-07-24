@@ -608,7 +608,7 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
 ## srcset
 
-Generate image variations and markup for the "data-srcset" attribute (requires [Lazysizes](https://github.com/aFarkas/lazysizes)).
+Generate image variations and markup for the "data-srcset" or "data-bgset" attribute (requires [Lazysizes](https://github.com/aFarkas/lazysizes)).
 
 **Image sizes**
 
@@ -640,6 +640,11 @@ Image resize options array can be passed as optional second parameter (read more
 
 Note that the following CSS rule should be present if you are using data-sizes="auto": `img[data-sizes="auto"] { display: block; width: 100%; }` (read more at the [Lazysizes](https://github.com/aFarkas/lazysizes) documentation).
 
+You can also use the filter to generate markup for the [bgset](https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/bgset) Lazysizes plugin:
+
+```php
+<div data-bgset="{$img|srcset:'1200x360,/2,/3'|noescape}" class="lazyload" data-sizes="auto"></div>
+```
 
 ## surround
 
