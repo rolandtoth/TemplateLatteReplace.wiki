@@ -615,7 +615,7 @@ Allows saving data to a variable to reuse later. It's meant to be used with the 
  width="{gettemp()->width}" height="{gettemp()->height}" alt="{gettemp()->description}" />
 ```
 
-In this example the img tag is outputted only if there is an image with a tag "logo", and right here we save the image object to a variable using `savetemp`. When adding the src tag we don't need to repeat the `page->images->get('tags=logo')` part again but use the `gettemp()` function to retrieve it. After that we resize it and save it again, to use the resized image to add width, height and alt attributes.
+In this example the img tag is outputted only if there is an image with a tag "logo", and right here we save the image object to a variable using `savetemp`. When adding the src tag we don't need to repeat the `$page->images->get('tags=logo')` part again but use the `gettemp()` function to retrieve it. After that we resize it and save it again, to use the resized image to add width, height and alt attributes.
 
 The filter doesn't modify the data it was called on. This means you can use it when chaining filters to save a certain state, eg:
 
