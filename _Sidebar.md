@@ -47,6 +47,7 @@
 - [protectemail](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#protectemail)
 - [renderpager](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#renderpager)
 - [sanitize](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#sanitize)
+- [savetemp](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#savetemp)
 - [srcset](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#srcset)
 - [surround](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#surround)
 - [truncatehtml](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#truncatehtml)
