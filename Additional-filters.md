@@ -606,6 +606,25 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 ```
 
 
+## savetemp
+
+Allows saving data to a variable to reuse later. It's meant to be used with the `gettemp()` global function to retrieve data.
+
+```php
+<img n:if="($page->images->get('tags=logo')|savetemp)" src="{(gettemp()->width(700)|savetemp)->url}"
+ width="{gettemp()->width}" height="{gettemp()->height}" alt="{gettemp()->description}" />
+```
+
+In this example the img tag is outputted only if there is an image with a tag "logo", and right here we save the image object to a variable using `savetemp`. When adding the src tag we don't need to repeat the `page->images->get('tags=logo')` part again but use the `gettemp()` function to retrieve it. After that we resize it and save it again, to use the resized image to add width, height and alt attributes.
+
+The filter doesn't modify the data it was called on. This means you can use it when chaining filters to save a certain state, eg:
+
+```php
+<p>{('HELLO')|lower|savetemp|firstUpper|append:' World!'} - saved: {gettemp()}</p>
+// outputs: Hello World! - saved: hello
+```
+
+
 ## srcset
 
 Generate image variations and markup for the "data-srcset" or "data-bgset" attribute (requires [Lazysizes](https://github.com/aFarkas/lazysizes)).
