@@ -29,7 +29,7 @@
 - [default](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#default)
 - [embediframe](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#embediframe)
 - [embedyoutube](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#embedyoutube)
-- [first, last, firstkey, lastkey](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#first--last--firstkey--lastkey)
+- [first, last, firstkey, lastkey](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#first-last-firstkey-lastkey)
 - [get](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#get)
 - [getline](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getline)
 - [getlines](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getlines)
