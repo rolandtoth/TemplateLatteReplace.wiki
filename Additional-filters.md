@@ -262,7 +262,7 @@ The filter handles standard youtube URLs and playlist URLs too.
 
 
 
-## first, last
+## first, last, firstkey, lastkey
 
 Returns the first or last item of an array. If the data supplied is not an array, returns the original data.
 
@@ -272,6 +272,8 @@ Returns the first or last item of an array. If the data supplied is not an array
     {$myArray|last}
 </p>
 ```
+
+Filters `firstkey` and `lastkey` return the first and last keys of an associative array.
 
 
 ## get
