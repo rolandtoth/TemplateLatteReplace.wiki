@@ -669,6 +669,16 @@ You can also use the filter to generate markup for the [bgset](https://github.co
 <div data-bgset="{$img|srcset:'1200x360,/2,/3'|noescape}" class="lazyload" data-sizes="auto"></div>
 ```
 
+The filter adds a `_srcset` property to the $view object containing an associative array of image variation widths and urls, sorted in ascending order. You can use this to output the smallest or largest image variation's url, for example for LQIP's or noscript tags:
+
+```php
+<noscript>
+    <img src="{$view->_srcset|last}" alt=""/>
+</noscript>
+```
+
+
+
 ## surround
 
 Surround item or array of items with html tag. The angle brackets can be included or excluded around html tags.
