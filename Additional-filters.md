@@ -610,7 +610,7 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
 ## savetemp
 
-Allows saving data to reuse later with `$gettemp()`.
+Allows saving temporary data to reuse later with `$gettemp()`.
 
 ```php
 <img n:if="($page->images->get('tags=logo')|savetemp)" src="{($gettemp()->width(700)|savetemp)->url}"
