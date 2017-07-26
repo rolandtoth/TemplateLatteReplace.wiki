@@ -6,7 +6,7 @@ Template Latte Replace
 
 ## Install
 
-1. Install the module
+1. Install the module - version 0.5.1 and above requires PHP 7.0 or newer
 
 1. Create a "views" directory in "/site/templates/" directory
 
