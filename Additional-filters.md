@@ -287,15 +287,10 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 ```
 
 
-## getline
 
-Same as the `getlines` filter but retrieves only one item of an array.
+## getline, getlines
 
-
-
-## getlines
-
-Explode lines of a textarea field into an array, optionally with a filter to retrieve specific items only.
+The getlines filter explodes lines of a textarea field into an array, optionally with a filter to retrieve specific items only.
 
 If a separator is present in the source data then an associative array is returned. Default separator is `=` which can be modified (see below).
 
@@ -361,8 +356,8 @@ The example above will use facebook and linkedin values from the "default" langu
 Tip: for site-wide settings set up a variable in ready.php and use it in view files like this:
 
 ```php
-// ready.php
-$view->settings = array(1, 'settings');
+// ready.php - save the Home page's 'settings' textarea field content to a $settings variable
+$view->settings = $pages->get(1)->settings;
 ```
 
 ```php
@@ -370,6 +365,13 @@ $view->settings = array(1, 'settings');
     {$social}
 </p>
 ```
+
+Example for getline:
+
+```php
+<html lang="{$settings|getline:'locale'}">
+```
+
 
 
 ## getembedurl
