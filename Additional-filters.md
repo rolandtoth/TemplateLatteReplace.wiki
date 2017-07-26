@@ -626,7 +626,7 @@ The filter doesn't modify the data it was called on. This means you can use it w
 // outputs: Hello World! - saved: hello
 ```
 
-The `iff` macro provides a similar feature but `savetemp` is more versatile as it can be added more easily to existing markup.
+Macros `iff` and `setvar` provide similar features but `savetemp` is more versatile as it can be added more easily to existing markup.
 
 
 ## srcset
