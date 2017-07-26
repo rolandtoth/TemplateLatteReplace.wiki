@@ -343,7 +343,9 @@ Use `$my_field|getlines:'',':'` to change the separator to `:` (or anything else
 
 **Multilanguage support**
 
-Multilanguage is supported via InputfieldTextareaLanguage. However, if you need fallback to the default language you have to supply an array (pageID, fieldname) instead of field data (available from v0.4.7).
+Multilanguage is supported via InputfieldTextareaLanguage. If you've set the field's behavior to inherit values from default language if it's empty on the given language, data will be available for all languages.
+
+However, if the field on a non-default language is not empty, the missing lines won't be inherited. In such cases you will have to supply an array (pageID, fieldname) instead of field data (available from v0.4.7) to ensure inheritance.
 
 ```php
 <p n:foreach="(array(1, 'settings')|getlines:'facebook,linkedin') as $social">
@@ -351,7 +353,7 @@ Multilanguage is supported via InputfieldTextareaLanguage. However, if you need 
 </p>
 ```
 
-The example above will use facebook and linkedin values from the "default" language of the "settings" textarea if they were not found in the current language (using the "Home" page, id 1). This also means that you can set common data in the "default" language, no need to duplicate them in each languages.
+The example above will use facebook and linkedin values from the "default" language of the "settings" textarea if they were not found in the current language (using the "Home" page, id 1). This means that you can set common data in the "default" language, and add overrides to other languages, no need to duplicate everything in each language tab.
 
 Tip: for site-wide settings set up a variable in ready.php and use it in view files like this:
 
