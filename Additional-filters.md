@@ -325,17 +325,17 @@ phone = 123456789
 // facebook_id = 54546464646 (will be skipped)
 ```
 
+```php
+<p n:foreach="($my_field|getlines) as $key => $value">
+    {$key}: {$value}
+</p>
+```
+
 Use comma-separated values to add filters. Only matching items will be retrieved:
 
 ```php
 <p n:foreach="($my_field|getlines:'facebook,linkedin') as $social">
     {$social}
-</p>
-```
-
-```php
-<p n:foreach="($my_field|getlines) as $key => $value">
-    {$key}: {$value}
 </p>
 ```
 
