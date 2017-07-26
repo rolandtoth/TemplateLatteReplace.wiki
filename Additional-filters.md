@@ -23,22 +23,22 @@ This filter can be useful when chaining filters so you can modify the original d
 {var $arr = array(4,5,6)}
 {var $arr_assoc = array('one' => 'first', 'two' => 'second', 'three' => 'third')}
 
-{('Hello')|append:' World!'|bd}
+{('Hello')|append:' World!'}
 {*outputs: Hello World!*}
 
-{('World!')|prepend:'Hello '|bd}
-{*outputs: Hello World!*},7
+{('World!')|prepend:'Hello '}
+{*outputs: Hello World!*}
 
-{$arr|prepend:3|bd}
+{$arr|prepend:3}
 {*outputs: array(3,4,5,6)*}
 
-{$arr|append:7|bd}
-{*outputs: array(4,5,6)*}
+{$arr|append:7}
+{*outputs: array(4,5,6,7)*}
 
-{$arr|prepend:array(1,2,3)|bd}
+{$arr|prepend:array(1,2,3)}
 {*outputs: array(1,2,3,4,5,6)*}
 
-{$arr|append:array(7,8,9)|bd}
+{$arr|append:array(7,8,9)}
 {*outputs: array(4,5,6,7,8,9)*}
 
 {$arr_assoc|append:array('three' => 'new_third')|bd}
