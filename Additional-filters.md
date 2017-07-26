@@ -368,7 +368,7 @@ $view->settings = $pages->get(1)->settings;
 </p>
 ```
 
-Example for getline:
+Filter `getline` works the same way as getlines but returns a string instead an array:
 
 ```php
 <html lang="{$settings|getline:'locale'}">
