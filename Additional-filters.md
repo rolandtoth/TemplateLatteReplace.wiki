@@ -610,14 +610,14 @@ Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
 
 ## savetemp
 
-Allows saving data to a variable to reuse later. It's meant to be used with the `gettemp()` global function to retrieve data.
+Allows saving data to reuse later with `$gettemp()`.
 
 ```php
-<img n:if="($page->images->get('tags=logo')|savetemp)" src="{(gettemp()->width(700)|savetemp)->url}"
- width="{gettemp()->width}" height="{gettemp()->height}" alt="{gettemp()->description}" />
+<img n:if="($page->images->get('tags=logo')|savetemp)" src="{($gettemp()->width(700)|savetemp)->url}"
+ width="{$gettemp()->width}" height="{$gettemp()->height}" />
 ```
 
-In this example the img tag is outputted only if there is an image with a tag "logo", and right here we save the image object to a variable using `savetemp`. When adding the src tag we don't need to repeat the `$page->images->get('tags=logo')` part again but use the `gettemp()` function to retrieve it. After that we resize it and save it again, to use the resized image to add width, height and alt attributes.
+In this example the img tag is outputted only if there is an image with a tag "logo", and right here we save the image object to a variable using `savetemp`. When adding the src tag we don't need to repeat the `$page->images->get('tags=logo')` part again but use `$gettemp()` to retrieve it. After that we resize and save again, to use the resized image to add width and height attributes.
 
 The filter doesn't modify the data it was called on. This means you can use it when chaining filters to save a certain state, eg:
 
@@ -669,11 +669,11 @@ You can also use the filter to generate markup for the [bgset](https://github.co
 <div data-bgset="{$img|srcset:'1200x360,/2,/3'|noescape}" class="lazyload" data-sizes="auto"></div>
 ```
 
-The filter adds a `_srcset` property to the $view object containing an associative array of image variation widths and urls, sorted in ascending order. You can use this to output the smallest or largest image variation's url, for example for LQIP's or noscript tags:
+The filter adds an associative array of image variation widths and urls, sorted in ascending order, to a temporary variable that you can get using `$gettemp()` - see the `savetemp` filter for more info. You can use this to output the smallest or largest image variation's url, for example for LQIP's or noscript tags:
 
 ```php
 <noscript>
-    <img src="{$view->_srcset|last}" alt=""/>
+    <img src="{$gettemp()|last}" alt=""/>
 </noscript>
 ```
 
