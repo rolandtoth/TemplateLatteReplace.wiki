@@ -43,6 +43,8 @@ $view->editlinkDefaults = array(
 
 This way all edit links will have "Edit page" text and "edit-link" class by default and open in a new window. Setting parameters on individual edit links will override these.
 
+*Tip: if "attrs" starts with a "+" character, then it will be appended to the default args set in $view->editlinkDefaults instead overwriting (eg. `{editlink 'target' => $p, 'attrs' => '+class="top-right small"'}` )*.
+
 **Styling**
 
 The rendered link has no styling, you (the developer) should take care of that with custom CSS. By default the macro adds a `data-editlink` attribute that you can use as a selector.
