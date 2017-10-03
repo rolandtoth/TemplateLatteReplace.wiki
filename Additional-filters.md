@@ -381,7 +381,7 @@ Filter `getline` works the same way as getlines but returns a string instead an 
 Retrieves embed url from video urls. Currently Youtube and Vimeo are supported. Can be useful to use with `embediframe` filter.
 
 ```php
-{$page->video_url|getembedurl|embediframe}
+{$page->video_url|getembedurl|embediframe|noescape}
 ```
 
 
