@@ -451,6 +451,28 @@ The filter returns a numeric indexed array of:
 ```
 
 
+
+## hasoption
+
+Check if a Select Options field on a page has a given option selected.
+
+Consider a field named "page_options" with a selectable option `3=hide_header|Hide header`. In this case you can use one of the following to check if it's checked on a given page:
+
+* `page_options.3`
+* `page_options.hide_header`
+* `page_options.Hide header`
+
+```php
+{if ($page|hasoption:'page_options.hide_header')}
+<header>
+    <p>This line is visible only if the $page has "hide_header" checked/selected.</p>
+</header>
+{/if}
+```
+
+
+
+
 ## imageattrs
 
 Adds width, height and alt attributes to an image.
