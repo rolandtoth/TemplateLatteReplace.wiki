@@ -470,6 +470,7 @@ Consider a field named "page_options" with a selectable option `3=show_header|Sh
 {/if}
 ```
 
+The filter also checks whether the page template contains the field so there will be no error when applying it to pages with different templates (eg. when listing various type of pages).
 
 
 
