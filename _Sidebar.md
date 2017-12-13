@@ -37,6 +37,7 @@
 - [getpages](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getpages)
 - [getparent](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getparent)
 - [group](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#group)
+- [hasoption](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#hasoption)
 - [imageattrs](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#imageattrs)
 - [lazy](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#lazy)
 - [list](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#list)
