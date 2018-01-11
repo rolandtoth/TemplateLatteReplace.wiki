@@ -665,9 +665,15 @@ Generate image variations and markup for the "data-srcset" or "data-bgset" attri
 - separate set of image sizes with a comma, eg. `540x320,270x160`
 - use `0` if you would like to keep the existing image ratio, eg. `800x0` or `0x640`
 - multipliers or divisors can be used, eg. `300x200,*3,/2`. Here the second set will be `900x600`, the third one `150x100`. The filter will rearrange the sets in the final markup (from smallest to largest)
-- the first image size in a set should not be a multiplier nor a divisor
+- the first image size in a set should not be a multiplier nor a divisor (1)
 
 You'll need to add the `lazyload` class to the image to make Lazysizes work, and also the `data-sizes` tag. If you need a low quality placeholder or a fallback image in a noscript tag you will have to generate them manually.
+
+(1) You can use the keyword `original` to for the width and height of the image:
+
+```
+original,600x0,300x0 => 900x600, 600x400, 300x200 (if the input image is 900x600px)
+```
 
 Example:
 
