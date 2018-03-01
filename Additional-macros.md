@@ -98,6 +98,23 @@ An IF condition that sets a variable "$x" to the value of the condition. In the 
 ```
 
 
+## ifpage
+
+An IF condition to check if a given page exists. Also sets a `$p` variable if the page exists. Use `else` for the false part.
+
+```php
+{ifpage $pages->get('name=services')}
+    <h1>{$p->title|noescape}</h1>
+    <p>
+        Page exists!
+    </p>
+{else}
+    <p>Services page doesn't exist.</p>
+{/ifpage}
+```
+
+
+
 ## minify
 
 Minifies markup by removing whitespace and optionally performs other tweaks. Can be applied partially to sections or individual HTML tags.
