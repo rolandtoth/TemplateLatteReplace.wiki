@@ -307,7 +307,7 @@ Returns child pages, applied to a selector or a Page. A selector string can be p
 Alias `children` can also be used:
 
 ```php
-{if ($page|children:'template=blog')->count()}
+{if (1088|children:'template=blog')->count()}
     ...
 {/if}
 ```
