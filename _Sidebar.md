@@ -31,6 +31,7 @@
 - [embedyoutube](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#embedyoutube)
 - [first, last, firstkey, lastkey](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#first-last-firstkey-lastkey)
 - [get](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#get)
+- [getchildren](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getchildren)
 - [getline, getlines](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getline-getlines)
 - [getembedurl](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getembedurl)
 - [getpage](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#getpage)
