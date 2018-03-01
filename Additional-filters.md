@@ -304,7 +304,7 @@ Returns child pages, applied to a selector or a Page. A selector string can be p
 {/foreach}
 ```
 
-Alias `children` can also be used instead `getchildren`.
+Alias `children` can also be used:
 
 ```php
 {if ($page|children:'template=blog')->count()}
