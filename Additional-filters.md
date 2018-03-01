@@ -288,6 +288,32 @@ Provides an easy way to get a field value of a page. Defaults to the "title" fie
 
 
 
+## getchildren
+
+Returns child pages, applied to a selector or a Page. A selector string can be passed to filter children.
+
+```php
+{foreach (1023|getchildren) as $p}
+    {$p->title|noescape}
+{/foreach}
+```
+
+```php
+{foreach ($page|getchildren:'limit=4') as $p}
+    {include 'partials/article.latte', p => $p}
+{/foreach}
+```
+
+Alias `children` can also be used instead `getchildren`.
+
+```php
+{if ($page|children:'template=blog')->count()}
+    ...
+{/if}
+```
+
+
+
 ## getline, getlines
 
 The getlines filter explodes lines of a textarea field into an array, optionally with a filter to retrieve specific items only.
