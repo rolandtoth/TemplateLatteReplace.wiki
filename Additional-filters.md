@@ -456,7 +456,7 @@ Simply returns the given PageArray's parent page, eg. when using with getpages f
 
 Allows creating groups from a PageArray based on a page field value. This can be handy if you would like to output pages grouped by category or other value.
 
-The filter returns a numeric indexed array of:
+Returns an array of:
 
 - key: sanitized field value, eg. to use for class names
 - title: the human-readable name of the group (field value)
