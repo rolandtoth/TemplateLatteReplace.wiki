@@ -6,7 +6,7 @@ The module comes with a few helper macros besides the [built-in ones](https://la
 
 Renders a link to open the admin and edit the page passed as a parameter. The edit link will be visible only to users having the right to edit the page.
 
-The macro can't be used as an n:macro.
+Can't be used as an n:macro.
 
 **Parameters**:
 
