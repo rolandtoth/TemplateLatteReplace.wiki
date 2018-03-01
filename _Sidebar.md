@@ -1,4 +1,4 @@
-### General
+### Links
 
 - [Documentation](https://github.com/rolandtoth/TemplateLatteReplace/wiki)
 - [ProcessWire forum topic](https://processwire.com/talk/topic/13168-module-template-latte-replace/)
