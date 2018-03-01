@@ -10,6 +10,7 @@
 
 - [editlink](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#editlink)
 - [iff](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#iff)
+- [ifpage](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#ifpage)
 - [minify](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#minify)
 - [page](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#page)
 - [pages](/rolandtoth/TemplateLatteReplace/wiki/Additional-macros#pages)
