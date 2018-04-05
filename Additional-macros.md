@@ -98,6 +98,29 @@ An IF condition that sets a variable "$x" to the value of the condition output. 
 ```
 
 
+
+## ifloggedin
+
+A simple if macro to check if the current user is logged in.
+
+```php
+<p n:iflogggedin>
+    If you see this you are logged in.
+</p>
+```
+
+```php
+<p>
+{ifloggedin}
+    Hello bro.
+{else}
+    Hello, guest bro!
+{/ifloggedin}
+</p>
+```
+
+
+
 ## ifpage
 
 An IF condition to check if a given page exists. Also sets a `$p` variable if yes. You can use `else` for the false part.
