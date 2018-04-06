@@ -153,7 +153,7 @@ Available statuses:
 - public (*)
 - published (*)
 
-Statuses marked with an asterisk are not par of ProcessWire API:
+Statuses marked with an asterisk are not part of ProcessWire API:
 
 - public: equivalent to `$page->isPublic()`
 - published: not unbpublished + not hidden + not in trash: `!$page->hasStatus("unpublished") && !$page->hasStatus("hidden") && !$page->isTrash()`
