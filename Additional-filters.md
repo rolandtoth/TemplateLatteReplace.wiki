@@ -648,6 +648,36 @@ $view->renderPagerDefaults = array(
 ```
 
 
+## replacesubs
+
+Replace strings in format "((item))" with $array['item']. Mainly to be used with the `getlines` filter to replace placeholders in CKEditor content.
+
+Consider the following `settings` textarea data:
+
+```txt
+phone = 123456
+email = abcd@domain.com
+```
+
+Now you can use `((phone))` and `((email))` placeholders in eg. a CKEditor field to replace values. For example, the `body` CKEditor HTML content may look like this:
+
+```html
+<ul>
+   <li><strong>Phone</strong>: ((phone))</li>
+   <li><strong>Email</strong>: <a href="mailto:((email))">((email))</a></li>
+</ul>
+```
+
+Finally in the latte file you can apply the filter and set the replacement source ($page->settings):
+
+```php
+{$page->body|replacesubs:$page->settings|noescape}
+```
+
+The main advantage is that you don't need to hardcode keys into template files, unlike with `getline`/`getlines`. So eg. if you need to add another phone number, just add `phone2 = 99999` to the Settings field and then add the corresponding markup to the CKEditor.
+
+
+
 ## sanitize
 
 Applies ProcessWire's sanitizer. The alias "sanitizer" can also be used.
