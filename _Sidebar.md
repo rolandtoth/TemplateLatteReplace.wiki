@@ -50,6 +50,7 @@
 - [optionchecked](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#optionchecked)
 - [protectemail](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#protectemail)
 - [renderpager](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#renderpager)
+- [replacevalues](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#replacevalues)
 - [sanitize](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#sanitize)
 - [savetemp](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#savetemp)
 - [srcset](/rolandtoth/TemplateLatteReplace/wiki/Additional-filters#srcset)
