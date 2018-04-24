@@ -650,7 +650,7 @@ $view->renderPagerDefaults = array(
 
 ## replacesubs
 
-Replace strings in format "((item))" with $array['item']. Mainly to be used with the `getlines` filter to replace placeholders in CKEditor content.
+Allows adding placeholders in format `((item))` to fields to be replaced with data coming from an array. Mainly to be used with the `getlines` filter to replace placeholders in CKEditor content.
 
 Consider the following `settings` textarea data:
 
