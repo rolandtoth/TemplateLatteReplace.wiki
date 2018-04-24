@@ -568,7 +568,7 @@ The default textdomain file used for translations, eg. `/site/ready.php` or `/si
 - Load additional filters: whether to include additional filters (from v2.4)
 - Use latte extension: if checked, you can remove PHP tempate files and use only Latte files (from v2.5). Note: `admin.php` must be renamed to `admin.latte` if you check this (or alternatively create `admin.latte` file next to `admin.php` and add `require('./admin.php');` to it). For PHP logic you can still use ready.php (or _init.php) and use conditionals to target specific templates (eg. `if($page->template == 'basic-page')`).
 - Ignored templates: comma-separated list of templates to be ignored by Latte. Use template file names instead template labels. Defaults: `form-builder, email-administrator, email-autoresponder, HannaCode`.
-- Disable `noescape` filter: if you want to get rid of Latte's default Cross-Site-Scripting protection, check this. This way you can write templates without needing to add the noescape filter. (from v0.4.3)
+- Disable `noescape` filter: removed from v0.5.9
 
 ### Clear cache
 
