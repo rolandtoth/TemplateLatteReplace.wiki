@@ -109,6 +109,7 @@ Pass an array of options to fine-tune:
 
 - **root**: root page to start the breadcrumb from (selector or Page). Default: Home page 
 - **addHome**: whether to prepend the Home page. Default: true
+- **field**: which field to use for the link texts. Default: "title"
 - **addCurrent**: append the current page. Default: false
 - **addCurrentLink**: whether to add link when appending the current page. Default: false
 - **class**: CSS class to add to the "ul" tag. Default: "breadcrumb". Pass an empty string to remove class.
